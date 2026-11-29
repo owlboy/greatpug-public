@@ -3,21 +3,21 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.11.08"
   },
   "weather": {
-    "fetched_at_utc": "2026-11-29T01:02:55Z",
-    "fetched_at_unix": 1795914175,
+    "fetched_at_utc": "2026-11-29T01:30:55Z",
+    "fetched_at_unix": 1795915855,
     "units": "imperial",
-    "temperature": 42,
-    "relative_humidity_percent": 79,
+    "temperature": 41,
+    "relative_humidity_percent": 81,
     "pressure_hpa": 1006,
-    "wind_speed": 4,
-    "wind_gusts": 7,
-    "wind_direction_deg": 250,
-    "cloud_cover_percent": 44,
+    "wind_speed": 5,
+    "wind_gusts": 8,
+    "wind_direction_deg": 243,
+    "cloud_cover_percent": 76,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
     "weather_ids": [
-      802
+      803
     ],
     "forecast": [
       {
@@ -38,12 +38,12 @@
       {
         "date": "2026-11-29",
         "temp_min": 33,
-        "temp_max": 44,
+        "temp_max": 43,
         "weather_ids": [
           500
         ],
         "precip_chance_percent": 100,
-        "rain_mm": 0,
+        "rain_mm": 1,
         "snow_mm": null,
         "wind_speed": 13,
         "cloud_cover_percent": 100,
@@ -52,8 +52,8 @@
       },
       {
         "date": "2026-11-30",
-        "temp_min": 28,
-        "temp_max": 37,
+        "temp_min": 29,
+        "temp_max": 42,
         "weather_ids": [
           803
         ],
@@ -61,28 +61,28 @@
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 10,
-        "cloud_cover_percent": 71,
+        "cloud_cover_percent": 76,
         "sunrise_unix": 1796044081,
         "sunset_unix": 1796077440
       },
       {
         "date": "2026-12-01",
         "temp_min": 30,
-        "temp_max": 41,
+        "temp_max": 42,
         "weather_ids": [
-          804
+          616
         ],
-        "precip_chance_percent": 26,
-        "rain_mm": null,
-        "snow_mm": null,
+        "precip_chance_percent": 77,
+        "rain_mm": 0,
+        "snow_mm": 0,
         "wind_speed": 9,
-        "cloud_cover_percent": 100,
+        "cloud_cover_percent": 99,
         "sunrise_unix": 1796130547,
         "sunset_unix": 1796163818
       },
       {
         "date": "2026-12-02",
-        "temp_min": 33,
+        "temp_min": 32,
         "temp_max": 47,
         "weather_ids": [
           804
@@ -91,7 +91,7 @@
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 8,
-        "cloud_cover_percent": 99,
+        "cloud_cover_percent": 98,
         "sunrise_unix": 1796217011,
         "sunset_unix": 1796250199
       }

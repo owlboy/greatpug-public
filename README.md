@@ -28,6 +28,16 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.11.26 & 2026.11.27
+* Reactivated stations
+* Started a lighting overhaul using Glim
+* Improved various meshes
+* Improved wood materials
+* Improved various other materials and textures
+* Improved the Environmental Controls door
+* Misc minor changes and fixes
+* Additional Trust and Safety improvements.
+
 #### The Great Pug - 2026.11.08
 * Removed Halloween at The Pug
 * Various lighting tweaks - Still in progress!

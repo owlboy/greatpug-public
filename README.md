@@ -28,6 +28,19 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.04
+* Officially switched to [Glim](https://github.com/z3y/glim)!
+* Rebaked lighting a few times!
+* Improved door behavior, including sound!
+* Improved pool table stability - Thanks @onevr!
+* Portals are now blocked from being dropped inside The Pug. Take them outside.
+* Dried off the boxes out back
+* Reduced shader count
+* Improved LODs for some objects
+* Added LODs to some objects
+* Improved light map UVs along the walls in the main staircase
+* Misc minor changes and improvements
+
 #### The Great Pug - 2026.11.26 & 2026.11.27
 * Reactivated stations
 * Started a lighting overhaul using Glim

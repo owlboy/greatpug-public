@@ -64,7 +64,8 @@ weather_obj="$(
 )"
 
 # The timestamp is a freshness heartbeat. Publish it after every successful fetch,
-# even when rounded weather values have not changed.
-jq --argjson weather "$weather_obj" '.weather = $weather' "$STATE_FILE" > "$TMP_FILE"
+# even when rounded weather values have not changed. The history of earlier readings
+# (.weather.history, which the world's runway choice reads) is carried forward.
+jq --argjson weather "$weather_obj" -f scripts/weather-with-history.jq "$STATE_FILE" > "$TMP_FILE"
 mv "$TMP_FILE" "$STATE_FILE"
 echo "Weather data refreshed at $(date)"

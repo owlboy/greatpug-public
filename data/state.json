@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.04?v=2"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-11T10:17:30Z",
-    "fetched_at_unix": 1796984250,
+    "fetched_at_utc": "2026-12-11T10:59:30Z",
+    "fetched_at_unix": 1796986770,
     "units": "imperial",
     "temperature": 26,
     "relative_humidity_percent": 90,
-    "pressure_hpa": 1013,
+    "pressure_hpa": 1014,
     "wind_speed": 3,
     "wind_gusts": null,
     "wind_direction_deg": 300,
     "winds_aloft": [
-      [850, 1409, 315, 8.5],
-      [700, 2926, 320, 16.2],
-      [500, 5457, 328, 33.5],
-      [300, 8998, 333, 51.1]
+      [850, 1411, 308, 8],
+      [700, 2929, 322, 16.3],
+      [500, 5468, 327, 31.6],
+      [300, 9016, 332, 48.2]
     ],
-    "winds_aloft_valid_unix": 1796983200,
+    "winds_aloft_valid_unix": 1796986800,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 0,
     "rain_last_hour_mm": null,
@@ -27,7 +27,7 @@
     "weather_ids": [800],
     "cloud_layers": [],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1796982780,
+    "cloud_layers_observed_unix": 1796986380,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -101,6 +101,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1796984250,
+        "wind_speed": 3,
+        "wind_gusts": null,
+        "wind_direction_deg": 300,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1796981730,
         "wind_speed": 5,
         "wind_gusts": null,
@@ -123,15 +132,6 @@
         "wind_speed": 0,
         "wind_gusts": null,
         "wind_direction_deg": 0,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1796974170,
-        "wind_speed": 5,
-        "wind_gusts": null,
-        "wind_direction_deg": 290,
         "weather_ids": [800],
         "cloud_cover_percent": 0,
         "is_precipitating": false

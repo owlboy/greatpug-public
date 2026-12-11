@@ -3,15 +3,15 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.04?v=2"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-11T06:47:30Z",
-    "fetched_at_unix": 1796971650,
+    "fetched_at_utc": "2026-12-11T07:29:30Z",
+    "fetched_at_unix": 1796974170,
     "units": "imperial",
     "temperature": 28,
-    "relative_humidity_percent": 83,
-    "pressure_hpa": 1014,
-    "wind_speed": 3,
+    "relative_humidity_percent": 84,
+    "pressure_hpa": 1013,
+    "wind_speed": 5,
     "wind_gusts": null,
-    "wind_direction_deg": 300,
+    "wind_direction_deg": 290,
     "winds_aloft": [
       [850, 1398, 327, 10.8],
       [700, 2912, 314, 16.7],
@@ -27,7 +27,7 @@
     "weather_ids": [800],
     "cloud_layers": [],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1796968380,
+    "cloud_layers_observed_unix": 1796971980,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -101,6 +101,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1796971650,
+        "wind_speed": 3,
+        "wind_gusts": null,
+        "wind_direction_deg": 300,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1796969130,
         "wind_speed": 3,
         "wind_gusts": null,
@@ -129,24 +138,6 @@
       },
       {
         "fetched_at_unix": 1796964930,
-        "wind_speed": 3,
-        "wind_gusts": null,
-        "wind_direction_deg": 290,
-        "weather_ids": [803],
-        "cloud_cover_percent": 75,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1796964510,
-        "wind_speed": 3,
-        "wind_gusts": null,
-        "wind_direction_deg": 290,
-        "weather_ids": [803],
-        "cloud_cover_percent": 75,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1796961990,
         "wind_speed": 3,
         "wind_gusts": null,
         "wind_direction_deg": 290,

@@ -3,20 +3,20 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.04?v=2"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-11T21:43:30Z",
-    "fetched_at_unix": 1797025410,
+    "fetched_at_utc": "2026-12-11T21:57:30Z",
+    "fetched_at_unix": 1797026250,
     "units": "imperial",
-    "temperature": 40,
-    "relative_humidity_percent": 66,
+    "temperature": 39,
+    "relative_humidity_percent": 67,
     "pressure_hpa": 1012,
     "wind_speed": 12,
     "wind_gusts": null,
     "wind_direction_deg": 170,
     "winds_aloft": [
-      [850, 1416, 226, 9.1],
-      [700, 2962, 281, 14.6],
-      [500, 5531, 307, 21.1],
-      [300, 9118, 299, 35.7]
+      [850, 1418, 228, 9.5],
+      [700, 2965, 283, 15.7],
+      [500, 5535, 305, 21.2],
+      [300, 9121, 298, 35]
     ],
     "winds_aloft_valid_unix": 1797026400,
     "winds_aloft_source": "open-meteo",
@@ -26,11 +26,10 @@
     "is_precipitating": false,
     "weather_ids": [801],
     "cloud_layers": [
-      [1, 2438, 0],
       [1, 3048, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1797022380,
+    "cloud_layers_observed_unix": 1797025980,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -104,6 +103,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797025410,
+        "wind_speed": 12,
+        "wind_gusts": null,
+        "wind_direction_deg": 170,
+        "weather_ids": [801],
+        "cloud_cover_percent": 20,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797022891,
         "wind_speed": 2,
         "wind_gusts": 10,
@@ -153,15 +161,6 @@
         "wind_speed": 10,
         "wind_gusts": 20,
         "wind_direction_deg": 190,
-        "weather_ids": [803],
-        "cloud_cover_percent": 75,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797014490,
-        "wind_speed": 9,
-        "wind_gusts": null,
-        "wind_direction_deg": 180,
         "weather_ids": [803],
         "cloud_cover_percent": 75,
         "is_precipitating": false

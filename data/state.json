@@ -3,37 +3,39 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.04?v=2"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-11T11:41:30Z",
-    "fetched_at_unix": 1796989290,
+    "fetched_at_utc": "2026-12-11T12:02:32Z",
+    "fetched_at_unix": 1796990552,
     "units": "imperial",
-    "temperature": 25,
-    "relative_humidity_percent": 91,
-    "pressure_hpa": 1014,
-    "wind_speed": 0,
-    "wind_gusts": null,
-    "wind_direction_deg": 0,
+    "temperature": 24,
+    "relative_humidity_percent": 90,
+    "pressure_hpa": 1013,
+    "wind_speed": 2,
+    "wind_gusts": 3,
+    "wind_direction_deg": 266,
     "winds_aloft": [
-      [850, 1415, 298, 7.4],
-      [700, 2936, 324, 16.1],
-      [500, 5481, 326, 29.2],
-      [300, 9035, 329, 45.1]
+      [850, 1410, 296, 9.6],
+      [700, 2931, 320, 16.7],
+      [500, 5475, 326, 29.6],
+      [300, 9032, 328, 45.3]
     ],
     "winds_aloft_valid_unix": 1796990400,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 0,
+    "cloud_cover_percent": 7,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
     "weather_ids": [800],
-    "cloud_layers": [],
+    "cloud_layers": [
+      [1, 7620, 0]
+    ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1796986380,
+    "cloud_layers_observed_unix": 1796989980,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
       {
         "date": "2026-12-11",
-        "temp_min": 25,
+        "temp_min": 24,
         "temp_max": 40,
         "weather_ids": [804],
         "precip_chance_percent": 0,
@@ -100,6 +102,15 @@
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1796989290,
+        "wind_speed": 0,
+        "wind_gusts": null,
+        "wind_direction_deg": 0,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1796986770,
         "wind_speed": 3,

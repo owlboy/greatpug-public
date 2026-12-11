@@ -3,28 +3,28 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.04?v=2"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-11T16:35:30Z",
-    "fetched_at_unix": 1797006930,
+    "fetched_at_utc": "2026-12-11T16:42:30Z",
+    "fetched_at_unix": 1797007350,
     "units": "imperial",
     "temperature": 35,
-    "relative_humidity_percent": 80,
+    "relative_humidity_percent": 79,
     "pressure_hpa": 1015,
-    "wind_speed": 7,
-    "wind_gusts": null,
-    "wind_direction_deg": 190,
+    "wind_speed": 2,
+    "wind_gusts": 6,
+    "wind_direction_deg": 191,
     "winds_aloft": [
-      [850, 1418, 298, 7.3],
-      [700, 2951, 307, 14.4],
-      [500, 5506, 308, 20.5],
-      [300, 9082, 314, 37]
+      [850, 1422, 297, 6.8],
+      [700, 2955, 306, 13.9],
+      [500, 5512, 305, 20.5],
+      [300, 9090, 310, 37.2]
     ],
     "winds_aloft_valid_unix": 1797008400,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 75,
+    "cloud_cover_percent": 98,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
-    "weather_ids": [803],
+    "weather_ids": [804],
     "cloud_layers": [
       [1, 5791, 0],
       [3, 7620, 0]
@@ -38,12 +38,12 @@
         "date": "2026-12-11",
         "temp_min": 23,
         "temp_max": 38,
-        "weather_ids": [803],
+        "weather_ids": [804],
         "precip_chance_percent": 0,
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 11,
-        "cloud_cover_percent": 75,
+        "cloud_cover_percent": 98,
         "sunrise_unix": 1796995127,
         "sunset_unix": 1797027735
       },
@@ -103,6 +103,15 @@
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1797006930,
+        "wind_speed": 7,
+        "wind_gusts": null,
+        "wind_direction_deg": 190,
+        "weather_ids": [803],
+        "cloud_cover_percent": 75,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1797005250,
         "wind_speed": 7,

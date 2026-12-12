@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.11"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-12T06:07:30Z",
-    "fetched_at_unix": 1797055650,
+    "fetched_at_utc": "2026-12-12T06:49:30Z",
+    "fetched_at_unix": 1797058170,
     "units": "imperial",
     "temperature": 35,
-    "relative_humidity_percent": 85,
+    "relative_humidity_percent": 86,
     "pressure_hpa": 1009,
     "wind_speed": 9,
     "wind_gusts": null,
     "wind_direction_deg": 150,
     "winds_aloft": [
-      [850, 1406, 223, 19.8],
-      [700, 2972, 245, 9.7],
-      [500, 5548, 251, 14.6],
-      [300, 9135, 267, 27]
+      [850, 1407, 228, 21],
+      [700, 2973, 231, 10.1],
+      [500, 5549, 238, 16.4],
+      [300, 9139, 260, 26.2]
     ],
-    "winds_aloft_valid_unix": 1797055200,
+    "winds_aloft_valid_unix": 1797058800,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 0,
     "rain_last_hour_mm": null,
@@ -33,7 +33,7 @@
     "forecast": [
       {
         "date": "2026-12-12",
-        "temp_min": 33,
+        "temp_min": 34,
         "temp_max": 51,
         "weather_ids": [500],
         "precip_chance_percent": 100,
@@ -101,6 +101,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797055650,
+        "wind_speed": 9,
+        "wind_gusts": null,
+        "wind_direction_deg": 150,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797055231,
         "wind_speed": 11,
         "wind_gusts": 20,
@@ -139,15 +148,6 @@
       {
         "fetched_at_unix": 1797048930,
         "wind_speed": 12,
-        "wind_gusts": null,
-        "wind_direction_deg": 160,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797046410,
-        "wind_speed": 13,
         "wind_gusts": null,
         "wind_direction_deg": 160,
         "weather_ids": [800],

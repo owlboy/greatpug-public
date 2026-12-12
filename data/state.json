@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.11"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-12T09:50:50Z",
-    "fetched_at_unix": 1797069050,
+    "fetched_at_utc": "2026-12-12T10:32:50Z",
+    "fetched_at_unix": 1797071570,
     "units": "imperial",
-    "temperature": 36,
-    "relative_humidity_percent": 85,
+    "temperature": 37,
+    "relative_humidity_percent": 86,
     "pressure_hpa": 1007,
-    "wind_speed": 13,
+    "wind_speed": 12,
     "wind_gusts": null,
     "wind_direction_deg": 180,
     "winds_aloft": [
-      [850, 1398, 218, 17.4],
-      [700, 2965, 204, 16.6],
-      [500, 5547, 229, 18.9],
-      [300, 9131, 245, 23.6]
+      [850, 1393, 208, 16.8],
+      [700, 2960, 203, 20.6],
+      [500, 5544, 232, 19.6],
+      [300, 9127, 245, 24.4]
     ],
-    "winds_aloft_valid_unix": 1797069600,
+    "winds_aloft_valid_unix": 1797073200,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 0,
     "rain_last_hour_mm": null,
@@ -27,7 +27,7 @@
     "weather_ids": [800],
     "cloud_layers": [],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1797065580,
+    "cloud_layers_observed_unix": 1797069180,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -101,6 +101,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797069050,
+        "wind_speed": 13,
+        "wind_gusts": null,
+        "wind_direction_deg": 180,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797066530,
         "wind_speed": 13,
         "wind_gusts": null,
@@ -129,15 +138,6 @@
       },
       {
         "fetched_at_unix": 1797061910,
-        "wind_speed": 9,
-        "wind_gusts": null,
-        "wind_direction_deg": 160,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797059430,
         "wind_speed": 9,
         "wind_gusts": null,
         "wind_direction_deg": 160,

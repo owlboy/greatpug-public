@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.11"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-12T11:07:50Z",
-    "fetched_at_unix": 1797073670,
+    "fetched_at_utc": "2026-12-12T11:49:50Z",
+    "fetched_at_unix": 1797076190,
     "units": "imperial",
-    "temperature": 37,
+    "temperature": 36,
     "relative_humidity_percent": 85,
     "pressure_hpa": 1006,
     "wind_speed": 13,
     "wind_gusts": null,
     "wind_direction_deg": 170,
     "winds_aloft": [
-      [850, 1394, 208, 16.4],
-      [700, 2961, 204, 20.7],
-      [500, 5545, 230, 19.3],
-      [300, 9129, 243, 24.4]
+      [850, 1388, 211, 17.2],
+      [700, 2952, 205, 22.4],
+      [500, 5541, 234, 20.8],
+      [300, 9124, 239, 24.6]
     ],
-    "winds_aloft_valid_unix": 1797073200,
+    "winds_aloft_valid_unix": 1797076800,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 0,
     "rain_last_hour_mm": null,
@@ -101,6 +101,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797073670,
+        "wind_speed": 13,
+        "wind_gusts": null,
+        "wind_direction_deg": 170,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797073251,
         "wind_speed": 3,
         "wind_gusts": 11,
@@ -132,24 +141,6 @@
         "wind_speed": 13,
         "wind_gusts": null,
         "wind_direction_deg": 180,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797066110,
-        "wind_speed": 5,
-        "wind_gusts": 12,
-        "wind_direction_deg": 177,
-        "weather_ids": [803],
-        "cloud_cover_percent": 66,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797064430,
-        "wind_speed": 12,
-        "wind_gusts": null,
-        "wind_direction_deg": 170,
         "weather_ids": [800],
         "cloud_cover_percent": 0,
         "is_precipitating": false

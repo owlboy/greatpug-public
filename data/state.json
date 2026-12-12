@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.11"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-12T12:03:50Z",
-    "fetched_at_unix": 1797077030,
+    "fetched_at_utc": "2026-12-12T12:45:50Z",
+    "fetched_at_unix": 1797079550,
     "units": "imperial",
     "temperature": 36,
     "relative_humidity_percent": 86,
-    "pressure_hpa": 1005,
+    "pressure_hpa": 1006,
     "wind_speed": 10,
     "wind_gusts": null,
     "wind_direction_deg": 170,
     "winds_aloft": [
-      [850, 1390, 206, 17.2],
-      [700, 2954, 206, 21.8],
-      [500, 5544, 235, 21],
-      [300, 9127, 241, 24]
+      [850, 1385, 212, 17.8],
+      [700, 2947, 218, 21.3],
+      [500, 5542, 236, 21.6],
+      [300, 9124, 240, 24]
     ],
-    "winds_aloft_valid_unix": 1797076800,
+    "winds_aloft_valid_unix": 1797080400,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 40,
     "rain_last_hour_mm": null,
@@ -42,7 +42,7 @@
         "rain_mm": 1,
         "snow_mm": null,
         "wind_speed": 18,
-        "cloud_cover_percent": 85,
+        "cloud_cover_percent": 76,
         "sunrise_unix": 1797081576,
         "sunset_unix": 1797114141
       },
@@ -103,6 +103,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797077030,
+        "wind_speed": 10,
+        "wind_gusts": null,
+        "wind_direction_deg": 170,
+        "weather_ids": [802],
+        "cloud_cover_percent": 40,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797076610,
         "wind_speed": 13,
         "wind_gusts": null,
@@ -149,15 +158,6 @@
       },
       {
         "fetched_at_unix": 1797069050,
-        "wind_speed": 13,
-        "wind_gusts": null,
-        "wind_direction_deg": 180,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797066530,
         "wind_speed": 13,
         "wind_gusts": null,
         "wind_direction_deg": 180,

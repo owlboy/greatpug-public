@@ -30,6 +30,7 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 ### Change Log
 #### The Great Pug - 2026.12.11
 * Improved the stability of the pool table further
+* Improved the appearance of sliding doors for remote users
 * Improved the fireplace appearance
 * Improved the volume level of various audio sources
 * Improved toilet flushing

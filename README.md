@@ -28,6 +28,16 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.11
+* Improved the stability of the pool table further
+* Improved the fireplace appearance
+* Improved the volume level of various audio sources
+* Improved toilet flushing
+* The Glim lighting overhaul continues
+* Misc minor adjustments and fixes
+* Updated com.vrchat.base to v3.10.7
+* Updated com.vrchat.worlds to v3.10.7
+
 #### The Great Pug - 2026.12.04
 * Officially switched to [Glim](https://github.com/z3y/glim)!
 * Rebaked lighting a few times!

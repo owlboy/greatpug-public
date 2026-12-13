@@ -28,6 +28,11 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.12
+* Improved LOD culling - Fewer objects should be culled early for users who have LOD set to “low” in the VRChat settings
+* The transition to Glim CONTINUES!
+* Misc changes and improvements
+
 #### The Great Pug - 2026.12.11
 * Improved the stability of the pool table further
 * Improved the appearance of sliding doors for remote users

@@ -3,15 +3,15 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.12"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-13T05:40:50Z",
-    "fetched_at_unix": 1797140450,
+    "fetched_at_utc": "2026-12-13T06:01:50Z",
+    "fetched_at_unix": 1797141710,
     "units": "imperial",
-    "temperature": 37,
-    "relative_humidity_percent": 78,
+    "temperature": 36,
+    "relative_humidity_percent": 79,
     "pressure_hpa": 1010,
     "wind_speed": 7,
     "wind_gusts": 15,
-    "wind_direction_deg": 252,
+    "wind_direction_deg": 248,
     "winds_aloft": [
       [850, 1381, 288, 13.6],
       [700, 2889, 257, 20.6],
@@ -20,32 +20,19 @@
     ],
     "winds_aloft_valid_unix": 1797141600,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 100,
+    "cloud_cover_percent": 98,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
     "weather_ids": [804],
     "cloud_layers": [
-      [4, 823, 0]
+      [4, 762, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1797137580,
+    "cloud_layers_observed_unix": 1797141180,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
-      {
-        "date": "2026-12-12",
-        "temp_min": 35,
-        "temp_max": 53,
-        "weather_ids": [500],
-        "precip_chance_percent": 100,
-        "rain_mm": 1,
-        "snow_mm": null,
-        "wind_speed": 17,
-        "cloud_cover_percent": 90,
-        "sunrise_unix": 1797081576,
-        "sunset_unix": 1797114141
-      },
       {
         "date": "2026-12-13",
         "temp_min": 26,
@@ -97,11 +84,33 @@
         "cloud_cover_percent": 100,
         "sunrise_unix": 1797427354,
         "sunset_unix": 1797459785
+      },
+      {
+        "date": "2026-12-17",
+        "temp_min": 26,
+        "temp_max": 32,
+        "weather_ids": [600],
+        "precip_chance_percent": 100,
+        "rain_mm": null,
+        "snow_mm": 3,
+        "wind_speed": 11,
+        "cloud_cover_percent": 100,
+        "sunrise_unix": 1797513793,
+        "sunset_unix": 1797546202
       }
     ],
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1797140450,
+        "wind_speed": 7,
+        "wind_gusts": 15,
+        "wind_direction_deg": 252,
+        "weather_ids": [804],
+        "cloud_cover_percent": 100,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1797137930,
         "wind_speed": 7,

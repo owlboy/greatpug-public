@@ -3,28 +3,28 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.12"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-13T12:47:50Z",
-    "fetched_at_unix": 1797166070,
+    "fetched_at_utc": "2026-12-13T13:02:10Z",
+    "fetched_at_unix": 1797166930,
     "units": "imperial",
     "temperature": 26,
-    "relative_humidity_percent": 83,
-    "pressure_hpa": 1016,
-    "wind_speed": 7,
-    "wind_gusts": null,
-    "wind_direction_deg": 210,
+    "relative_humidity_percent": 84,
+    "pressure_hpa": 1015,
+    "wind_speed": 4,
+    "wind_gusts": 10,
+    "wind_direction_deg": 208,
     "winds_aloft": [
-      [850, 1428, 273, 19],
-      [700, 2924, 261, 24.4],
-      [500, 5399, 245, 49.6],
-      [300, 8916, 239, 64.4]
+      [850, 1430, 272, 18.9],
+      [700, 2925, 259, 25.5],
+      [500, 5402, 246, 49],
+      [300, 8918, 240, 64.1]
     ],
     "winds_aloft_valid_unix": 1797166800,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 20,
+    "cloud_cover_percent": 4,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
-    "weather_ids": [801],
+    "weather_ids": [800],
     "cloud_layers": [
       [1, 7620, 0]
     ],
@@ -37,12 +37,12 @@
         "date": "2026-12-13",
         "temp_min": 26,
         "temp_max": 41,
-        "weather_ids": [801],
+        "weather_ids": [800],
         "precip_chance_percent": 0,
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 15,
-        "cloud_cover_percent": 13,
+        "cloud_cover_percent": 10,
         "sunrise_unix": 1797168023,
         "sunset_unix": 1797200548
       },
@@ -102,6 +102,15 @@
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1797166070,
+        "wind_speed": 7,
+        "wind_gusts": null,
+        "wind_direction_deg": 210,
+        "weather_ids": [801],
+        "cloud_cover_percent": 20,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1797163550,
         "wind_speed": 7,

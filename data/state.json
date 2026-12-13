@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.12"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-13T12:05:50Z",
-    "fetched_at_unix": 1797163550,
+    "fetched_at_utc": "2026-12-13T12:47:50Z",
+    "fetched_at_unix": 1797166070,
     "units": "imperial",
     "temperature": 26,
-    "relative_humidity_percent": 81,
-    "pressure_hpa": 1014,
+    "relative_humidity_percent": 83,
+    "pressure_hpa": 1016,
     "wind_speed": 7,
     "wind_gusts": null,
     "wind_direction_deg": 210,
     "winds_aloft": [
-      [850, 1420, 274, 18.9],
-      [700, 2919, 260, 23.7],
-      [500, 5396, 244, 50],
-      [300, 8915, 239, 62.7]
+      [850, 1428, 273, 19],
+      [700, 2924, 261, 24.4],
+      [500, 5399, 245, 49.6],
+      [300, 8916, 239, 64.4]
     ],
-    "winds_aloft_valid_unix": 1797163200,
+    "winds_aloft_valid_unix": 1797166800,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 20,
     "rain_last_hour_mm": null,
@@ -42,7 +42,7 @@
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 15,
-        "cloud_cover_percent": 11,
+        "cloud_cover_percent": 13,
         "sunrise_unix": 1797168023,
         "sunset_unix": 1797200548
       },
@@ -103,6 +103,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797163550,
+        "wind_speed": 7,
+        "wind_gusts": null,
+        "wind_direction_deg": 210,
+        "weather_ids": [801],
+        "cloud_cover_percent": 20,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797163130,
         "wind_speed": 5,
         "wind_gusts": null,
@@ -131,15 +140,6 @@
       },
       {
         "fetched_at_unix": 1797156830,
-        "wind_speed": 5,
-        "wind_gusts": null,
-        "wind_direction_deg": 0,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797154310,
         "wind_speed": 5,
         "wind_gusts": null,
         "wind_direction_deg": 0,

@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.13"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-14T12:07:07Z",
-    "fetched_at_unix": 1797250027,
+    "fetched_at_utc": "2026-12-14T12:49:07Z",
+    "fetched_at_unix": 1797252547,
     "units": "imperial",
     "temperature": 25,
     "relative_humidity_percent": 80,
-    "pressure_hpa": 1014,
+    "pressure_hpa": 1016,
     "wind_speed": 0,
     "wind_gusts": null,
     "wind_direction_deg": 0,
     "winds_aloft": [
-      [850, 1417, 344, 9.1],
-      [700, 2917, 268, 14.6],
-      [500, 5451, 227, 27.6],
-      [300, 8997, 215, 58.7]
+      [850, 1419, 354, 7.9],
+      [700, 2918, 271, 12.3],
+      [500, 5448, 226, 26.5],
+      [300, 8995, 211, 56.4]
     ],
-    "winds_aloft_valid_unix": 1797249600,
+    "winds_aloft_valid_unix": 1797253200,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 100,
     "rain_last_hour_mm": null,
@@ -103,6 +103,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797250027,
+        "wind_speed": 0,
+        "wind_gusts": null,
+        "wind_direction_deg": 0,
+        "weather_ids": [804],
+        "cloud_cover_percent": 100,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797247928,
         "wind_speed": 0,
         "wind_gusts": null,
@@ -125,24 +134,6 @@
         "wind_speed": 3,
         "wind_gusts": null,
         "wind_direction_deg": 180,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797242467,
-        "wind_speed": 1,
-        "wind_gusts": 3,
-        "wind_direction_deg": 171,
-        "weather_ids": [804],
-        "cloud_cover_percent": 100,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797240787,
-        "wind_speed": 0,
-        "wind_gusts": null,
-        "wind_direction_deg": 0,
         "weather_ids": [800],
         "cloud_cover_percent": 0,
         "is_precipitating": false

@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.13"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-14T06:10:07Z",
-    "fetched_at_unix": 1797228607,
+    "fetched_at_utc": "2026-12-14T06:52:07Z",
+    "fetched_at_unix": 1797231127,
     "units": "imperial",
-    "temperature": 27,
-    "relative_humidity_percent": 72,
-    "pressure_hpa": 1017,
+    "temperature": 25,
+    "relative_humidity_percent": 73,
+    "pressure_hpa": 1018,
     "wind_speed": 0,
     "wind_gusts": null,
     "wind_direction_deg": 0,
     "winds_aloft": [
-      [850, 1437, 289, 13.3],
-      [700, 2935, 244, 23.9],
-      [500, 5443, 242, 35.4],
-      [300, 8968, 234, 59.3]
+      [850, 1432, 301, 12.3],
+      [700, 2928, 251, 23.1],
+      [500, 5441, 242, 33.2],
+      [300, 8968, 234, 61.4]
     ],
-    "winds_aloft_valid_unix": 1797228000,
+    "winds_aloft_valid_unix": 1797231600,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 0,
     "rain_last_hour_mm": null,
@@ -33,7 +33,7 @@
     "forecast": [
       {
         "date": "2026-12-14",
-        "temp_min": 26,
+        "temp_min": 25,
         "temp_max": 39,
         "weather_ids": [804],
         "precip_chance_percent": 0,
@@ -101,6 +101,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797228607,
+        "wind_speed": 0,
+        "wind_gusts": null,
+        "wind_direction_deg": 0,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797228188,
         "wind_speed": 5,
         "wind_gusts": 10,
@@ -147,15 +156,6 @@
       },
       {
         "fetched_at_unix": 1797220207,
-        "wind_speed": 6,
-        "wind_gusts": null,
-        "wind_direction_deg": 220,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797217687,
         "wind_speed": 6,
         "wind_gusts": null,
         "wind_direction_deg": 220,

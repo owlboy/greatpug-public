@@ -4,8 +4,8 @@
     "fixture": true
   },
   "weather": {
-    "fetched_at_utc": "2026-12-14T22:02:00Z",
-    "fetched_at_unix": 1797285720,
+    "fetched_at_utc": "2026-12-14T22:44:00Z",
+    "fetched_at_unix": 1797288240,
     "units": "imperial",
     "temperature": 38,
     "relative_humidity_percent": 88,
@@ -19,7 +19,7 @@
       [500, 5640, 270, 27.5],
       [300, 9330, 280, 41.2]
     ],
-    "winds_aloft_valid_unix": 1797285600,
+    "winds_aloft_valid_unix": 1797289200,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 100,
     "rain_last_hour_mm": null,
@@ -32,7 +32,7 @@
       [4, 2438, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1797285300,
+    "cloud_layers_observed_unix": 1797287820,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [],
@@ -40,7 +40,7 @@
     "override": null,
     "history": [
       {
-        "fetched_at_unix": 1797285120,
+        "fetched_at_unix": 1797287640,
         "wind_speed": 16,
         "wind_gusts": 29,
         "wind_direction_deg": 340,
@@ -49,7 +49,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797284520,
+        "fetched_at_unix": 1797287040,
         "wind_speed": 16,
         "wind_gusts": 29,
         "wind_direction_deg": 340,
@@ -58,7 +58,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797283920,
+        "fetched_at_unix": 1797286440,
         "wind_speed": 16,
         "wind_gusts": 29,
         "wind_direction_deg": 340,
@@ -67,7 +67,7 @@
         "is_precipitating": true
       },
       {
-        "fetched_at_unix": 1797283320,
+        "fetched_at_unix": 1797285840,
         "wind_speed": 16,
         "wind_gusts": 29,
         "wind_direction_deg": 340,
@@ -76,7 +76,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797282720,
+        "fetched_at_unix": 1797285240,
         "wind_speed": 16,
         "wind_gusts": 29,
         "wind_direction_deg": 340,
@@ -85,7 +85,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797282120,
+        "fetched_at_unix": 1797284640,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -94,7 +94,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797281520,
+        "fetched_at_unix": 1797284040,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -103,7 +103,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797280920,
+        "fetched_at_unix": 1797283440,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -112,7 +112,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797280320,
+        "fetched_at_unix": 1797282840,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -121,7 +121,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797279720,
+        "fetched_at_unix": 1797282240,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -130,7 +130,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797279120,
+        "fetched_at_unix": 1797281640,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -139,7 +139,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797278520,
+        "fetched_at_unix": 1797281040,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -148,7 +148,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797277920,
+        "fetched_at_unix": 1797280440,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -157,7 +157,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797277320,
+        "fetched_at_unix": 1797279840,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -166,7 +166,7 @@
         "is_precipitating": false
       },
       {
-        "fetched_at_unix": 1797276720,
+        "fetched_at_unix": 1797279240,
         "wind_speed": 12,
         "wind_gusts": null,
         "wind_direction_deg": 180,
@@ -234,9 +234,9 @@
     "v": 1,
     "source": "AeroDataBox",
     "attribution": "Flight data: AeroDataBox",
-    "generated_utc": "2026-12-14T22:02:00Z",
-    "window_start_epoch_min": 29954702,
-    "window_end_epoch_min": 29954942,
+    "generated_utc": "2026-12-14T22:44:00Z",
+    "window_start_epoch_min": 29954744,
+    "window_end_epoch_min": 29954984,
     "airports": [
       "MSP",
       "ORD",
@@ -245,87 +245,87 @@
       "DTW"
     ],
     "rows": [
-      [29954702, 0, 1, 0],
-      [29954707, 1, 2, 1],
-      [29954712, 0, 3, 2],
-      [29954717, 1, 1, 3],
-      [29954722, 0, 2, 1],
-      [29954727, 1, 4, 0],
-      [29954732, 0, 5, 4],
-      [29954737, 1, 1, 1],
-      [29954742, 0, 2, 3],
-      [29954747, 1, 3, 1],
-      [29954752, 0, 1, 0],
-      [29954757, 1, 2, 4],
-      [29954762, 0, 4, 2],
-      [29954767, 1, 5, 1],
-      [29954772, 0, 1, 1],
-      [29954777, 1, 2, 0],
-      [29954782, 0, 3, 4],
-      [29954787, 1, 1, 2],
-      [29954792, 0, 2, 3],
-      [29954797, 1, 4, 1],
-      [29954802, 0, 5, 0],
-      [29954807, 1, 1, 4],
-      [29954812, 0, 2, 2],
-      [29954817, 1, 3, 3],
-      [29954822, 0, 1, 1],
-      [29954827, 1, 2, 1],
-      [29954832, 0, 4, 4],
-      [29954837, 1, 5, 2],
-      [29954842, 0, 1, 3],
-      [29954847, 1, 2, 1],
-      [29954852, 0, 3, 0],
-      [29954857, 1, 1, 1],
-      [29954862, 0, 2, 2],
-      [29954867, 1, 4, 3],
-      [29954872, 0, 5, 1],
-      [29954877, 1, 1, 0],
-      [29954882, 0, 2, 4],
-      [29954887, 1, 3, 1],
-      [29954892, 0, 1, 3],
-      [29954897, 1, 2, 1],
-      [29954902, 0, 4, 0],
-      [29954907, 1, 5, 4],
-      [29954912, 0, 1, 2],
-      [29954917, 1, 2, 1],
-      [29954922, 0, 3, 1],
-      [29954927, 1, 1, 0],
-      [29954932, 0, 2, 4],
-      [29954937, 1, 4, 2],
-      [29954942, 0, 5, 3]
+      [29954744, 0, 1, 0],
+      [29954749, 1, 2, 1],
+      [29954754, 0, 3, 2],
+      [29954759, 1, 1, 3],
+      [29954764, 0, 2, 1],
+      [29954769, 1, 4, 0],
+      [29954774, 0, 5, 4],
+      [29954779, 1, 1, 1],
+      [29954784, 0, 2, 3],
+      [29954789, 1, 3, 1],
+      [29954794, 0, 1, 0],
+      [29954799, 1, 2, 4],
+      [29954804, 0, 4, 2],
+      [29954809, 1, 5, 1],
+      [29954814, 0, 1, 1],
+      [29954819, 1, 2, 0],
+      [29954824, 0, 3, 4],
+      [29954829, 1, 1, 2],
+      [29954834, 0, 2, 3],
+      [29954839, 1, 4, 1],
+      [29954844, 0, 5, 0],
+      [29954849, 1, 1, 4],
+      [29954854, 0, 2, 2],
+      [29954859, 1, 3, 3],
+      [29954864, 0, 1, 1],
+      [29954869, 1, 2, 1],
+      [29954874, 0, 4, 4],
+      [29954879, 1, 5, 2],
+      [29954884, 0, 1, 3],
+      [29954889, 1, 2, 1],
+      [29954894, 0, 3, 0],
+      [29954899, 1, 1, 1],
+      [29954904, 0, 2, 2],
+      [29954909, 1, 4, 3],
+      [29954914, 0, 5, 1],
+      [29954919, 1, 1, 0],
+      [29954924, 0, 2, 4],
+      [29954929, 1, 3, 1],
+      [29954934, 0, 1, 3],
+      [29954939, 1, 2, 1],
+      [29954944, 0, 4, 0],
+      [29954949, 1, 5, 4],
+      [29954954, 0, 1, 2],
+      [29954959, 1, 2, 1],
+      [29954964, 0, 3, 1],
+      [29954969, 1, 1, 0],
+      [29954974, 0, 2, 4],
+      [29954979, 1, 4, 2],
+      [29954984, 0, 5, 3]
     ]
   },
   "airspace": {
     "v": 1,
     "source": "FAA NAS Status",
     "attribution": "Airport status: FAA",
-    "generated_utc": "2026-12-14T22:02:00Z",
+    "generated_utc": "2026-12-14T22:44:00Z",
     "msn": {
       "state": "stop",
       "affects": "arrivals",
       "reason": "weather",
-      "start_epoch_min": 29954752,
+      "start_epoch_min": 29954794,
       "start_source": "faa",
-      "end_epoch_min": 29954792
+      "end_epoch_min": 29954834
     },
     "holds": [
       {
         "ap": "ORD",
         "affects": "departures",
         "reason": "weather",
-        "start_epoch_min": 29954762,
+        "start_epoch_min": 29954804,
         "start_source": "faa",
-        "end_epoch_min": 29954822
+        "end_epoch_min": 29954864
       }
     ],
     "msn_next": {
       "state": "delay",
       "affects": "arrivals",
       "reason": "weather",
-      "start_epoch_min": 29954792,
+      "start_epoch_min": 29954834,
       "start_source": "first_seen",
-      "end_epoch_min": 29954852,
+      "end_epoch_min": 29954894,
       "delay_min": 25
     }
   }

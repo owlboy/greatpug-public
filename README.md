@@ -28,6 +28,14 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.13
+* The Yule goat rises again! 🐐🔥
+* Added additional holiday decorations
+* Adjusted various textures across the world
+* Adjusted and tweaked lighting even more!
+* Added additional Pool Table improvements
+* Misc minor changes and fixes
+
 #### The Great Pug - 2026.12.12
 * Improved LOD culling - Fewer objects should be culled early for users who have LOD set to “low” in the VRChat settings
 * The transition to Glim CONTINUES!

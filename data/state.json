@@ -3,28 +3,28 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.13"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-14T16:47:07Z",
-    "fetched_at_unix": 1797266827,
+    "fetched_at_utc": "2026-12-14T17:01:07Z",
+    "fetched_at_unix": 1797267667,
     "units": "imperial",
     "temperature": 30,
-    "relative_humidity_percent": 65,
+    "relative_humidity_percent": 64,
     "pressure_hpa": 1014,
-    "wind_speed": 0,
-    "wind_gusts": null,
-    "wind_direction_deg": 0,
+    "wind_speed": 2,
+    "wind_gusts": 8,
+    "wind_direction_deg": 349,
     "winds_aloft": [
-      [850, 1400, 65, 4.3],
-      [700, 2891, 282, 6.8],
-      [500, 5414, 218, 21.9],
-      [300, 8953, 198, 45.1]
+      [850, 1407, 47, 3.2],
+      [700, 2897, 283, 7.3],
+      [500, 5421, 217, 22.3],
+      [300, 8956, 199, 44.4]
     ],
     "winds_aloft_valid_unix": 1797267600,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 75,
+    "cloud_cover_percent": 94,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
-    "weather_ids": [803],
+    "weather_ids": [804],
     "cloud_layers": [
       [3, 4572, 0]
     ],
@@ -37,12 +37,12 @@
         "date": "2026-12-14",
         "temp_min": 24,
         "temp_max": 35,
-        "weather_ids": [803],
+        "weather_ids": [804],
         "precip_chance_percent": 0,
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 6,
-        "cloud_cover_percent": 75,
+        "cloud_cover_percent": 94,
         "sunrise_unix": 1797254469,
         "sunset_unix": 1797286958
       },
@@ -102,6 +102,15 @@
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1797266827,
+        "wind_speed": 0,
+        "wind_gusts": null,
+        "wind_direction_deg": 0,
+        "weather_ids": [803],
+        "cloud_cover_percent": 75,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1797264307,
         "wind_speed": 0,

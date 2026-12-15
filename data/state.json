@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.14"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-15T10:06:44Z",
-    "fetched_at_unix": 1797329204,
+    "fetched_at_utc": "2026-12-15T10:48:44Z",
+    "fetched_at_unix": 1797331724,
     "units": "imperial",
     "temperature": 24,
     "relative_humidity_percent": 75,
-    "pressure_hpa": 1008,
+    "pressure_hpa": 1010,
     "wind_speed": 3,
     "wind_gusts": null,
     "wind_direction_deg": 290,
     "winds_aloft": [
-      [850, 1364, 258, 4.8],
-      [700, 2840, 260, 5.4],
-      [500, 5296, 222, 15],
-      [300, 8774, 220, 17]
+      [850, 1365, 265, 4.5],
+      [700, 2841, 248, 5.2],
+      [500, 5294, 215, 14.6],
+      [300, 8769, 210, 18.4]
     ],
-    "winds_aloft_valid_unix": 1797328800,
+    "winds_aloft_valid_unix": 1797332400,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 0,
     "rain_last_hour_mm": null,
@@ -101,6 +101,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797329204,
+        "wind_speed": 3,
+        "wind_gusts": null,
+        "wind_direction_deg": 290,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797328784,
         "wind_speed": 1,
         "wind_gusts": 3,
@@ -134,24 +143,6 @@
         "wind_direction_deg": 0,
         "weather_ids": [804],
         "cloud_cover_percent": 89,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797320384,
-        "wind_speed": 0,
-        "wind_gusts": null,
-        "wind_direction_deg": 0,
-        "weather_ids": [804],
-        "cloud_cover_percent": 100,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797317940,
-        "wind_speed": 1,
-        "wind_gusts": 7,
-        "wind_direction_deg": 298,
-        "weather_ids": [804],
-        "cloud_cover_percent": 98,
         "is_precipitating": false
       }
     ]

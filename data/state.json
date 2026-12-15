@@ -3,33 +3,33 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.14"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-15T21:38:34Z",
-    "fetched_at_unix": 1797370714,
+    "fetched_at_utc": "2026-12-15T22:05:19Z",
+    "fetched_at_unix": 1797372319,
     "units": "imperial",
-    "temperature": 29,
-    "relative_humidity_percent": 54,
-    "pressure_hpa": 1012,
-    "wind_speed": 3,
-    "wind_gusts": 7,
-    "wind_direction_deg": 30,
+    "temperature": 28,
+    "relative_humidity_percent": 53,
+    "pressure_hpa": 1010,
+    "wind_speed": 6,
+    "wind_gusts": null,
+    "wind_direction_deg": 330,
     "winds_aloft": [
-      [850, 1367, 250, 2.4],
-      [700, 2827, 323, 4.4],
-      [500, 5262, 7, 12],
-      [300, 8758, 6, 18.3]
+      [850, 1375, 247, 1.9],
+      [700, 2833, 322, 3.8],
+      [500, 5270, 2, 10.7],
+      [300, 8765, 4, 17]
     ],
     "winds_aloft_valid_unix": 1797372000,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 1,
+    "cloud_cover_percent": 75,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
-    "weather_ids": [800],
+    "weather_ids": [803],
     "cloud_layers": [
-      [3, 1402, 0]
+      [3, 1524, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1797367980,
+    "cloud_layers_observed_unix": 1797371580,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -102,6 +102,15 @@
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1797370714,
+        "wind_speed": 3,
+        "wind_gusts": 7,
+        "wind_direction_deg": 30,
+        "weather_ids": [800],
+        "cloud_cover_percent": 1,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1797370296,
         "wind_speed": 5,

@@ -28,6 +28,10 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.14
+* Added additional Pool Table improvements
+* Added additional Sliding Door improvements
+
 #### The Great Pug - 2026.12.13
 * The Yule goat rises again! 🐐🔥
 * Added additional holiday decorations

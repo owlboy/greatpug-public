@@ -3,24 +3,24 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.14"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-15T08:00:44Z",
-    "fetched_at_unix": 1797321644,
+    "fetched_at_utc": "2026-12-15T08:42:44Z",
+    "fetched_at_unix": 1797324164,
     "units": "imperial",
     "temperature": 26,
     "relative_humidity_percent": 74,
     "pressure_hpa": 1010,
-    "wind_speed": 1,
-    "wind_gusts": 4,
-    "wind_direction_deg": 0,
+    "wind_speed": 5,
+    "wind_gusts": null,
+    "wind_direction_deg": 290,
     "winds_aloft": [
-      [850, 1360, 273, 3.3],
-      [700, 2837, 268, 5.4],
-      [500, 5299, 210, 16.6],
-      [300, 8769, 211, 16]
+      [850, 1359, 268, 4.9],
+      [700, 2835, 265, 5.8],
+      [500, 5295, 218, 15.9],
+      [300, 8765, 216, 16]
     ],
-    "winds_aloft_valid_unix": 1797321600,
+    "winds_aloft_valid_unix": 1797325200,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 89,
+    "cloud_cover_percent": 100,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
@@ -38,12 +38,12 @@
         "date": "2026-12-15",
         "temp_min": 23,
         "temp_max": 31,
-        "weather_ids": [801],
+        "weather_ids": [803],
         "precip_chance_percent": 0,
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 8,
-        "cloud_cover_percent": 19,
+        "cloud_cover_percent": 78,
         "sunrise_unix": 1797340912,
         "sunset_unix": 1797373370
       },
@@ -56,7 +56,7 @@
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 8,
-        "cloud_cover_percent": 95,
+        "cloud_cover_percent": 99,
         "sunrise_unix": 1797427354,
         "sunset_unix": 1797459785
       },
@@ -67,35 +67,35 @@
         "weather_ids": [600],
         "precip_chance_percent": 100,
         "rain_mm": null,
-        "snow_mm": 1,
-        "wind_speed": 10,
+        "snow_mm": 2,
+        "wind_speed": 9,
         "cloud_cover_percent": 100,
         "sunrise_unix": 1797513793,
         "sunset_unix": 1797546202
       },
       {
         "date": "2026-12-18",
-        "temp_min": 24,
-        "temp_max": 31,
-        "weather_ids": [801],
+        "temp_min": 25,
+        "temp_max": 30,
+        "weather_ids": [803],
         "precip_chance_percent": 0,
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 7,
-        "cloud_cover_percent": 12,
+        "cloud_cover_percent": 79,
         "sunrise_unix": 1797600231,
         "sunset_unix": 1797632622
       },
       {
         "date": "2026-12-19",
         "temp_min": 23,
-        "temp_max": 35,
+        "temp_max": 33,
         "weather_ids": [600],
         "precip_chance_percent": 20,
         "rain_mm": null,
-        "snow_mm": 1,
+        "snow_mm": 0,
         "wind_speed": 13,
-        "cloud_cover_percent": 0,
+        "cloud_cover_percent": 88,
         "sunrise_unix": 1797686666,
         "sunset_unix": 1797719044
       }
@@ -103,6 +103,15 @@
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1797321644,
+        "wind_speed": 1,
+        "wind_gusts": 4,
+        "wind_direction_deg": 0,
+        "weather_ids": [804],
+        "cloud_cover_percent": 89,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1797320384,
         "wind_speed": 0,
@@ -137,24 +146,6 @@
         "wind_direction_deg": 266,
         "weather_ids": [804],
         "cloud_cover_percent": 96,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797314160,
-        "wind_speed": 1,
-        "wind_gusts": 2,
-        "wind_direction_deg": 258,
-        "weather_ids": [804],
-        "cloud_cover_percent": 96,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797311640,
-        "wind_speed": 5,
-        "wind_gusts": 9,
-        "wind_direction_deg": 255,
-        "weather_ids": [804],
-        "cloud_cover_percent": 99,
         "is_precipitating": false
       }
     ]

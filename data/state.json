@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.14"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-16T04:49:49Z",
-    "fetched_at_unix": 1797396589,
+    "fetched_at_utc": "2026-12-16T05:31:49Z",
+    "fetched_at_unix": 1797399109,
     "units": "imperial",
     "temperature": 18,
     "relative_humidity_percent": 76,
-    "pressure_hpa": 1014,
+    "pressure_hpa": 1015,
     "wind_speed": 3,
-    "wind_gusts": 6,
-    "wind_direction_deg": 291,
+    "wind_gusts": 5,
+    "wind_direction_deg": 289,
     "winds_aloft": [
-      [850, 1372, 210, 2.1],
-      [700, 2842, 347, 6],
-      [500, 5340, 8, 23.7],
-      [300, 8884, 6, 48]
+      [850, 1371, 194, 2.6],
+      [700, 2849, 351, 6.4],
+      [500, 5357, 5, 27],
+      [300, 8908, 4, 46.3]
     ],
-    "winds_aloft_valid_unix": 1797397200,
+    "winds_aloft_valid_unix": 1797400800,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 0,
     "rain_last_hour_mm": null,
@@ -27,7 +27,7 @@
     "weather_ids": [800],
     "cloud_layers": [],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1797393180,
+    "cloud_layers_observed_unix": 1797396780,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -101,6 +101,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797396589,
+        "wind_speed": 3,
+        "wind_gusts": 6,
+        "wind_direction_deg": 291,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797394069,
         "wind_speed": 2,
         "wind_gusts": 5,
@@ -125,15 +134,6 @@
         "wind_direction_deg": 0,
         "weather_ids": [800],
         "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797386509,
-        "wind_speed": 4,
-        "wind_gusts": 7,
-        "wind_direction_deg": 330,
-        "weather_ids": [800],
-        "cloud_cover_percent": 1,
         "is_precipitating": false
       }
     ]

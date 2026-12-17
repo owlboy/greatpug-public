@@ -28,6 +28,16 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.16
+* Updated the old radio in The Roost
+* Fixed some missing collision
+* Fixed up the corner booth comfort when sitting really close to the corner - Thanks Alex!
+* Fixed some models poking through walls - Thanks Alex!
+* Tweaked and adjusted the new Glim lighting some more!
+* Added additional Pool Table improvements
+* Adjusted the LOD culling on additional items for users with LOD culling set to low in the VRChat settings
+* Misc minor changes and adjustments
+  
 #### The Great Pug - 2026.12.14
 * Added additional Pool Table improvements
 * Added additional Sliding Door improvements

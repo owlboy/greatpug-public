@@ -29,7 +29,7 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 ### Change Log
 #### The Great Pug - 2026.12.16
-* Additional improvements to door handling for desktop users - Thanks Alex!
+* Added additional improvements to door handling for desktop users - Thanks Alex!
 * Updated the old radio in The Roost
 * Fixed some missing collision
 * Fixed up the corner booth comfort when sitting really close to the corner - Thanks Alex!

@@ -3,28 +3,28 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.16?v=4"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-18T23:02:31Z",
-    "fetched_at_unix": 1797634951,
+    "fetched_at_utc": "2026-12-18T23:09:31Z",
+    "fetched_at_unix": 1797635371,
     "units": "imperial",
-    "temperature": 26,
-    "relative_humidity_percent": 69,
+    "temperature": 25,
+    "relative_humidity_percent": 70,
     "pressure_hpa": 1020,
-    "wind_speed": 1,
-    "wind_gusts": 3,
-    "wind_direction_deg": 250,
+    "wind_speed": 0,
+    "wind_gusts": null,
+    "wind_direction_deg": 0,
     "winds_aloft": [
-      [850, 1449, 304, 5.8],
-      [700, 2943, 308, 12.3],
-      [500, 5476, 300, 12.8],
-      [300, 8979, 293, 14]
+      [850, 1448, 295, 5.3],
+      [700, 2941, 309, 12.3],
+      [500, 5475, 298, 12.7],
+      [300, 8979, 287, 14]
     ],
     "winds_aloft_valid_unix": 1797634800,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 56,
+    "cloud_cover_percent": 20,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
-    "weather_ids": [803],
+    "weather_ids": [801],
     "cloud_layers": [
       [1, 7620, 0]
     ],
@@ -102,6 +102,15 @@
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1797634951,
+        "wind_speed": 1,
+        "wind_gusts": 3,
+        "wind_direction_deg": 250,
+        "weather_ids": [803],
+        "cloud_cover_percent": 56,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1797633271,
         "wind_speed": 3,

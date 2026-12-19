@@ -28,6 +28,12 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+
+#### The Great Pug - 2026.12.18
+* Updated the Pool Table interface
+* Tweaked lighting more
+* Misc minor changes and adjustments
+
 #### The Great Pug - 2026.12.16
 * Added additional improvements to door handling for desktop users - Thanks Alex!
 * Updated the old radio in The Roost

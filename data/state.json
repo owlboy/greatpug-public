@@ -3,24 +3,24 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.18"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-19T03:49:31Z",
-    "fetched_at_unix": 1797652171,
+    "fetched_at_utc": "2026-12-19T04:31:31Z",
+    "fetched_at_unix": 1797654691,
     "units": "imperial",
     "temperature": 19,
     "relative_humidity_percent": 83,
     "pressure_hpa": 1021,
-    "wind_speed": 0,
-    "wind_gusts": null,
-    "wind_direction_deg": 0,
+    "wind_speed": 5,
+    "wind_gusts": 8,
+    "wind_direction_deg": 218,
     "winds_aloft": [
-      [850, 1435, 287, 4.4],
-      [700, 2933, 302, 10.3],
-      [500, 5465, 289, 16.8],
-      [300, 8987, 325, 24.4]
+      [850, 1443, 283, 5.5],
+      [700, 2942, 299, 11.3],
+      [500, 5465, 288, 16.7],
+      [300, 8987, 312, 23.8]
     ],
-    "winds_aloft_valid_unix": 1797652800,
+    "winds_aloft_valid_unix": 1797656400,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 20,
+    "cloud_cover_percent": 18,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
@@ -29,13 +29,13 @@
       [1, 7620, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1797648780,
+    "cloud_layers_observed_unix": 1797652380,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
       {
         "date": "2026-12-18",
-        "temp_min": 19,
+        "temp_min": 18,
         "temp_max": 31,
         "weather_ids": [800],
         "precip_chance_percent": 0,
@@ -103,6 +103,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797652171,
+        "wind_speed": 0,
+        "wind_gusts": null,
+        "wind_direction_deg": 0,
+        "weather_ids": [801],
+        "cloud_cover_percent": 20,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797649651,
         "wind_speed": 0,
         "wind_gusts": null,
@@ -131,15 +140,6 @@
       },
       {
         "fetched_at_unix": 1797645031,
-        "wind_speed": 0,
-        "wind_gusts": null,
-        "wind_direction_deg": 0,
-        "weather_ids": [801],
-        "cloud_cover_percent": 20,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797642511,
         "wind_speed": 0,
         "wind_gusts": null,
         "wind_direction_deg": 0,

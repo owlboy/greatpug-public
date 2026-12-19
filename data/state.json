@@ -336,5 +336,23 @@
       [29962783, 1, 2, 4],
       [29962795, 1, 1, 0]
     ]
+  },
+  "airspace": {
+    "v": 1,
+    "source": "FAA NAS Status",
+    "attribution": "Airport status: FAA",
+    "generated_utc": "2026-12-19T11:32:05Z",
+    "msn": null,
+    "holds": [
+      {
+        "ap": "ORD",
+        "affects": "departures",
+        "reason": "staffing",
+        "start_epoch_min": 29961311,
+        "start_source": "faa",
+        "end_epoch_min": 29961390
+      }
+    ],
+    "msn_next": null
   }
 }

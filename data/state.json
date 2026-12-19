@@ -3,15 +3,15 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.18"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-19T19:48:05Z",
-    "fetched_at_unix": 1797709685,
+    "fetched_at_utc": "2026-12-19T20:02:05Z",
+    "fetched_at_unix": 1797710525,
     "units": "imperial",
     "temperature": 36,
     "relative_humidity_percent": 76,
     "pressure_hpa": 1006,
-    "wind_speed": 16,
-    "wind_gusts": 25,
-    "wind_direction_deg": 200,
+    "wind_speed": 8,
+    "wind_gusts": 16,
+    "wind_direction_deg": 254,
     "winds_aloft": [
       [850, 1367, 269, 19.9],
       [700, 2905, 281, 28.4],
@@ -20,18 +20,18 @@
     ],
     "winds_aloft_valid_unix": 1797710400,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 75,
+    "cloud_cover_percent": 22,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
-    "weather_ids": [803],
+    "weather_ids": [801],
     "cloud_layers": [
-      [1, 610, 0],
-      [1, 2743, 0],
+      [2, 762, 0],
+      [2, 4572, 0],
       [3, 5486, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1797706380,
+    "cloud_layers_observed_unix": 1797709980,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -39,12 +39,12 @@
         "date": "2026-12-19",
         "temp_min": 16,
         "temp_max": 37,
-        "weather_ids": [802],
+        "weather_ids": [801],
         "precip_chance_percent": 0,
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 14,
-        "cloud_cover_percent": 46,
+        "cloud_cover_percent": 24,
         "sunrise_unix": 1797686666,
         "sunset_unix": 1797719044
       },
@@ -104,6 +104,15 @@
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1797709685,
+        "wind_speed": 16,
+        "wind_gusts": 25,
+        "wind_direction_deg": 200,
+        "weather_ids": [803],
+        "cloud_cover_percent": 75,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1797707165,
         "wind_speed": 16,

@@ -28,6 +28,12 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.19
+* Updated the Liquid System!
+* Re-added glass clink sounds!
+* Updated pickup management
+* Updated pool cue sync
+* Misc minor changes and adjustments
 
 #### The Great Pug - 2026.12.18
 * Updated the Pool Table interface

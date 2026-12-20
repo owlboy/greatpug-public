@@ -3,28 +3,28 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.19"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-20T06:10:04Z",
-    "fetched_at_unix": 1797747004,
+    "fetched_at_utc": "2026-12-20T06:52:04Z",
+    "fetched_at_unix": 1797749524,
     "units": "imperial",
-    "temperature": 34,
-    "relative_humidity_percent": 79,
+    "temperature": 32,
+    "relative_humidity_percent": 84,
     "pressure_hpa": 1009,
-    "wind_speed": 2,
-    "wind_gusts": 7,
-    "wind_direction_deg": 231,
+    "wind_speed": 1,
+    "wind_gusts": 9,
+    "wind_direction_deg": 200,
     "winds_aloft": [
-      [850, 1394, 285, 14.9],
-      [700, 2920, 288, 24.9],
-      [500, 5433, 291, 49],
-      [300, 8945, 293, 52.9]
+      [850, 1398, 287, 13.9],
+      [700, 2922, 286, 23.3],
+      [500, 5437, 296, 47.2],
+      [300, 8955, 287, 53.2]
     ],
-    "winds_aloft_valid_unix": 1797746400,
+    "winds_aloft_valid_unix": 1797750000,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 75,
+    "cloud_cover_percent": 14,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
-    "weather_ids": [803],
+    "weather_ids": [801],
     "cloud_layers": [
       [3, 3048, 0],
       [3, 3658, 0]
@@ -104,6 +104,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797747004,
+        "wind_speed": 2,
+        "wind_gusts": 7,
+        "wind_direction_deg": 231,
+        "weather_ids": [803],
+        "cloud_cover_percent": 75,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797746584,
         "wind_speed": 2,
         "wind_gusts": 7,
@@ -153,15 +162,6 @@
         "wind_speed": 9,
         "wind_gusts": null,
         "wind_direction_deg": 260,
-        "weather_ids": [803],
-        "cloud_cover_percent": 75,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797735664,
-        "wind_speed": 4,
-        "wind_gusts": 10,
-        "wind_direction_deg": 240,
         "weather_ids": [803],
         "cloud_cover_percent": 75,
         "is_precipitating": false

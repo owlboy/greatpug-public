@@ -3,8 +3,8 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.19"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-20T17:43:04Z",
-    "fetched_at_unix": 1797788584,
+    "fetched_at_utc": "2026-12-20T17:57:04Z",
+    "fetched_at_unix": 1797789424,
     "units": "imperial",
     "temperature": 38,
     "relative_humidity_percent": 77,
@@ -13,10 +13,10 @@
     "wind_gusts": null,
     "wind_direction_deg": 0,
     "winds_aloft": [
-      [850, 1391, 263, 11.6],
-      [700, 2927, 266, 22.9],
-      [500, 5469, 288, 44.2],
-      [300, 8995, 290, 56.3]
+      [850, 1388, 272, 10.9],
+      [700, 2924, 267, 24.7],
+      [500, 5469, 288, 45.1],
+      [300, 8998, 288, 53.6]
     ],
     "winds_aloft_valid_unix": 1797789600,
     "winds_aloft_source": "open-meteo",
@@ -26,10 +26,11 @@
     "is_precipitating": false,
     "weather_ids": [804],
     "cloud_layers": [
-      [4, 2743, 0]
+      [3, 2591, 0],
+      [3, 7620, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1797785580,
+    "cloud_layers_observed_unix": 1797789180,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -103,6 +104,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1797788584,
+        "wind_speed": 0,
+        "wind_gusts": null,
+        "wind_direction_deg": 0,
+        "weather_ids": [804],
+        "cloud_cover_percent": 100,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1797786064,
         "wind_speed": 6,
         "wind_gusts": 11,
@@ -152,15 +162,6 @@
         "wind_speed": 7,
         "wind_gusts": 17,
         "wind_direction_deg": 240,
-        "weather_ids": [804],
-        "cloud_cover_percent": 100,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797778925,
-        "wind_speed": 2,
-        "wind_gusts": 18,
-        "wind_direction_deg": 0,
         "weather_ids": [804],
         "cloud_cover_percent": 100,
         "is_precipitating": false

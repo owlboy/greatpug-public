@@ -2,6 +2,9 @@ name: Update state.json version
 
 on:
   push:
+    # Path filters don't apply to tag pushes, so without this every release tag
+    # starts a run that then can't push its commit back onto the tag.
+    branches: [main]
     paths:
       - version/version.txt
   workflow_dispatch: {}
@@ -34,14 +37,16 @@ jobs:
               exit 1
             fi
 
-            jq --arg version "$version" '.metadata.version = $version' \
-              data/state.json > data/state.json.tmp
-            mv data/state.json.tmp data/state.json
-            if git diff --quiet -- data/state.json; then
+            # Compare the value, not the file: jq also reformats compact arrays,
+            # so a file diff shows changes even when the version is current.
+            if jq -e --arg version "$version" '.metadata.version == $version' data/state.json > /dev/null; then
               echo "Version is already current."
               exit 0
             fi
 
+            jq --arg version "$version" '.metadata.version = $version' \
+              data/state.json > data/state.json.tmp
+            mv data/state.json.tmp data/state.json
             git add data/state.json
             git commit -m "Update version in state.json"
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then

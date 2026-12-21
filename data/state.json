@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.19"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-21T04:06:04Z",
-    "fetched_at_unix": 1797825964,
+    "fetched_at_utc": "2026-12-21T04:48:04Z",
+    "fetched_at_unix": 1797828484,
     "units": "imperial",
     "temperature": 32,
-    "relative_humidity_percent": 81,
-    "pressure_hpa": 1011,
+    "relative_humidity_percent": 82,
+    "pressure_hpa": 1013,
     "wind_speed": 3,
     "wind_gusts": null,
     "wind_direction_deg": 0,
     "winds_aloft": [
-      [850, 1414, 311, 11.1],
-      [700, 2931, 292, 29.1],
-      [500, 5487, 288, 39.3],
-      [300, 9032, 303, 45.9]
+      [850, 1415, 312, 10.8],
+      [700, 2933, 293, 29.4],
+      [500, 5488, 287, 41.6],
+      [300, 9035, 303, 44.1]
     ],
-    "winds_aloft_valid_unix": 1797825600,
+    "winds_aloft_valid_unix": 1797829200,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 20,
     "rain_last_hour_mm": null,
@@ -74,7 +74,7 @@
       },
       {
         "date": "2026-12-23",
-        "temp_min": 32,
+        "temp_min": 27,
         "temp_max": 52,
         "weather_ids": [501],
         "precip_chance_percent": 100,
@@ -102,6 +102,15 @@
     "alerts": [],
     "override": null,
     "history": [
+      {
+        "fetched_at_unix": 1797825964,
+        "wind_speed": 3,
+        "wind_gusts": null,
+        "wind_direction_deg": 0,
+        "weather_ids": [801],
+        "cloud_cover_percent": 20,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1797825544,
         "wind_speed": 3,
@@ -140,15 +149,6 @@
       },
       {
         "fetched_at_unix": 1797817564,
-        "wind_speed": 3,
-        "wind_gusts": null,
-        "wind_direction_deg": 300,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1797815044,
         "wind_speed": 3,
         "wind_gusts": null,
         "wind_direction_deg": 300,

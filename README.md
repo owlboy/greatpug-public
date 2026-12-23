@@ -28,6 +28,16 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.22
+* Increased the volume on various sounds
+* Tweaked lighting even more, again!
+* The mini Yule Goats are now inflammable
+* Adjustments to the Roost radio
+* Adjustments to the pool table
+* Reduced network traffic a bit across a few scripts
+* Adjusted [PUG] logging
+* Misc minor changes and adjustments
+
 #### The Great Pug - 2026.12.19
 * Updated the Liquid System!
 * Re-added glass clink sounds!

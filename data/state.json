@@ -363,5 +363,23 @@
       [29969991, 1, 2, 2],
       [29969998, 1, 1, 1]
     ]
+  },
+  "airspace": {
+    "v": 1,
+    "source": "FAA NAS Status",
+    "attribution": "Airport status: FAA",
+    "generated_utc": "2026-12-24T13:26:56Z",
+    "msn": null,
+    "holds": [
+      {
+        "ap": "LGA",
+        "affects": "departures",
+        "reason": "weather",
+        "start_epoch_min": 29968627,
+        "start_source": "faa",
+        "end_epoch_min": 29968725
+      }
+    ],
+    "msn_next": null
   }
 }

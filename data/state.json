@@ -3,18 +3,18 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.23"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-24T13:50:57Z",
-    "fetched_at_unix": 1798120257,
+    "fetched_at_utc": "2026-12-24T13:57:56Z",
+    "fetched_at_unix": 1798120676,
     "units": "imperial",
     "temperature": 19,
-    "relative_humidity_percent": 81,
+    "relative_humidity_percent": 80,
     "pressure_hpa": 999,
     "wind_speed": 10,
     "wind_gusts": 22,
     "wind_direction_deg": 250,
     "winds_aloft": [
       [850, 1258, 267, 18],
-      [700, 2720, 272, 13.8],
+      [700, 2720, 267, 13.9],
       [500, 5185, 256, 16.6],
       [300, 8690, 221, 22.2]
     ],
@@ -22,16 +22,15 @@
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 100,
     "rain_last_hour_mm": null,
-    "snow_last_hour_mm": null,
-    "is_precipitating": false,
+    "snow_last_hour_mm": 0,
+    "is_precipitating": true,
     "weather_ids": [600],
     "cloud_layers": [
-      [2, 610, 0],
-      [4, 823, 0]
+      [4, 884, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1798116780,
-    "visibility_m": 4828,
+    "cloud_layers_observed_unix": 1798120380,
+    "visibility_m": 14484,
     "metar_wx": "-SN",
     "forecast": [
       {
@@ -104,6 +103,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1798120257,
+        "wind_speed": 10,
+        "wind_gusts": 22,
+        "wind_direction_deg": 250,
+        "weather_ids": [600],
+        "cloud_cover_percent": 100,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1798119836,
         "wind_speed": 10,
         "wind_gusts": 22,
@@ -156,15 +164,6 @@
         "weather_ids": [600],
         "cloud_cover_percent": 100,
         "is_precipitating": true
-      },
-      {
-        "fetched_at_unix": 1798108916,
-        "wind_speed": 12,
-        "wind_gusts": 28,
-        "wind_direction_deg": 250,
-        "weather_ids": [804],
-        "cloud_cover_percent": 100,
-        "is_precipitating": false
       }
     ]
   },

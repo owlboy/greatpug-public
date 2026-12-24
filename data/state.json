@@ -358,9 +358,17 @@
     "v": 1,
     "source": "FAA NAS Status",
     "attribution": "Airport status: FAA",
-    "generated_utc": "2026-12-24T14:34:56Z",
+    "generated_utc": "2026-12-24T15:10:56Z",
     "msn": null,
     "holds": [
+      {
+        "ap": "EWR",
+        "affects": "departures",
+        "reason": "weather",
+        "start_epoch_min": 29968735,
+        "start_source": "faa",
+        "end_epoch_min": 29968830
+      },
       {
         "ap": "LGA",
         "affects": "departures",

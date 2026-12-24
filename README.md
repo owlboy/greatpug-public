@@ -28,6 +28,11 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.23
+* Improved how crisp the lighting is
+* Tweaked materials that were too bright or too dark
+* Misc minor changes and improvements
+
 #### The Great Pug - 2026.12.22
 * Increased the volume on various sounds
 * Tweaked lighting even more, again!

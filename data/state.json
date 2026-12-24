@@ -3,28 +3,28 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.23"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-24T11:23:56Z",
-    "fetched_at_unix": 1798111436,
+    "fetched_at_utc": "2026-12-24T11:30:57Z",
+    "fetched_at_unix": 1798111857,
     "units": "imperial",
     "temperature": 18,
     "relative_humidity_percent": 81,
-    "pressure_hpa": 995,
+    "pressure_hpa": 997,
     "wind_speed": 10,
-    "wind_gusts": 21,
+    "wind_gusts": 20,
     "wind_direction_deg": 0,
     "winds_aloft": [
-      [850, 1236, 265, 17.6],
-      [700, 2705, 259, 15.8],
-      [500, 5185, 256, 17.6],
-      [300, 8702, 214, 25.5]
+      [850, 1239, 266, 17.2],
+      [700, 2706, 270, 17.7],
+      [500, 5181, 257, 17.5],
+      [300, 8692, 215, 24.6]
     ],
-    "winds_aloft_valid_unix": 1798110000,
+    "winds_aloft_valid_unix": 1798113600,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 100,
     "rain_last_hour_mm": null,
-    "snow_last_hour_mm": 0,
-    "is_precipitating": true,
-    "weather_ids": [600],
+    "snow_last_hour_mm": null,
+    "is_precipitating": false,
+    "weather_ids": [804],
     "cloud_layers": [
       [4, 792, 0]
     ],
@@ -103,6 +103,15 @@
     "override": null,
     "history": [
       {
+        "fetched_at_unix": 1798111436,
+        "wind_speed": 10,
+        "wind_gusts": 21,
+        "wind_direction_deg": 0,
+        "weather_ids": [600],
+        "cloud_cover_percent": 100,
+        "is_precipitating": true
+      },
+      {
         "fetched_at_unix": 1798108916,
         "wind_speed": 12,
         "wind_gusts": 28,
@@ -149,15 +158,6 @@
       },
       {
         "fetched_at_unix": 1798102616,
-        "wind_speed": 14,
-        "wind_gusts": 35,
-        "wind_direction_deg": 250,
-        "weather_ids": [804],
-        "cloud_cover_percent": 100,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798100936,
         "wind_speed": 14,
         "wind_gusts": 35,
         "wind_direction_deg": 250,

@@ -28,6 +28,13 @@ Please use the [issues](https://github.com/owlboy/greatpug-public/issues) featur
 
 
 ### Change Log
+#### The Great Pug - 2026.12.24
+* Major improvements to snow, including snow cover. Now we just need to wait for it to snow again 🙏❄️
+* Improvements to rain ingress
+* Added additional receiver tags to the breakable beer bottles out back
+* Improved the inflammable Yule Goats
+* Misc minor changes and fixes
+
 #### The Great Pug - 2026.12.23
 * Improved how crisp the lighting is
 * Tweaked materials that were too bright or too dark

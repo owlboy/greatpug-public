@@ -9,7 +9,8 @@
 # - A change of units starts over (values are never converted).
 #
 # .weather.snow (the winter's weather record, which only Aurora writes: src/modules/worldWeather/snow.js)
-# is kept exactly as it is in the file, so the world's snow stays on the ground meanwhile.
+# is kept exactly as it is in the file, so the world's snow stays on the ground meanwhile. Only
+# this season's: 15 October to 30 April in Central Standard Time, by the new reading's time.
 #
 # Usage: jq --argjson weather "$weather_obj" -f scripts/weather-with-history.jq data/state.json
 
@@ -28,6 +29,16 @@ def history($prev; $cur):
     | .[:24]
   else [] end;
 
+# The date the snow season at $unix started, or null outside it.
+def season($unix):
+  (($unix - 21600) | todate) as $day
+  | ($day[0:4] | tonumber) as $year
+  | if $day[5:10] >= "10-15" then "\($year)-10-15"
+    elif $day[5:10] <= "04-30" then "\($year - 1)-10-15"
+    else null end;
+
 ($weather | del(.history, .snow)) as $cur
-| ((.weather | objects | .snow | objects | {snow: .}) // {}) as $snow
+| season($cur.fetched_at_unix) as $season
+| ((.weather | objects | .snow | objects
+    | select($season != null and (.days | objects | .start_date) == $season) | {snow: .}) // {}) as $snow
 | .weather = ($cur + $snow + {history: history(.weather; $cur)})

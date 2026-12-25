@@ -8,6 +8,9 @@
 #   older than that (the reading still in force 150 minutes back); at most 24; newest first.
 # - A change of units starts over (values are never converted).
 #
+# .weather.snow (the winter's weather record, which only Aurora writes: src/modules/worldWeather/snow.js)
+# is kept exactly as it is in the file, so the world's snow stays on the ground meanwhile.
+#
 # Usage: jq --argjson weather "$weather_obj" -f scripts/weather-with-history.jq data/state.json
 
 def is_reading: type == "object" and (.fetched_at_unix | type) == "number" and (.fetched_at_unix | floor) == .fetched_at_unix;
@@ -25,5 +28,6 @@ def history($prev; $cur):
     | .[:24]
   else [] end;
 
-($weather | del(.history)) as $cur
-| .weather = ($cur + {history: history(.weather; $cur)})
+($weather | del(.history, .snow)) as $cur
+| ((.weather | objects | .snow | objects | {snow: .}) // {}) as $snow
+| .weather = ($cur + $snow + {history: history(.weather; $cur)})

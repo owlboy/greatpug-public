@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-25T21:08:20Z",
-    "fetched_at_unix": 1798232900,
+    "fetched_at_utc": "2026-12-25T21:50:21Z",
+    "fetched_at_unix": 1798235421,
     "units": "imperial",
     "temperature": 33,
-    "relative_humidity_percent": 52,
-    "pressure_hpa": 1011,
+    "relative_humidity_percent": 55,
+    "pressure_hpa": 1012,
     "wind_speed": 7,
     "wind_gusts": null,
     "wind_direction_deg": 210,
     "winds_aloft": [
-      [850, 1383, 269, 19.9],
-      [700, 2908, 283, 21.8],
-      [500, 5468, 295, 31.1],
-      [300, 9016, 284, 44.5]
+      [850, 1391, 265, 20],
+      [700, 2921, 289, 22.4],
+      [500, 5481, 292, 29.5],
+      [300, 9029, 279, 44.1]
     ],
-    "winds_aloft_valid_unix": 1798232400,
+    "winds_aloft_valid_unix": 1798236000,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 20,
     "rain_last_hour_mm": null,
@@ -132,6 +132,15 @@
     },
     "history": [
       {
+        "fetched_at_unix": 1798232900,
+        "wind_speed": 7,
+        "wind_gusts": null,
+        "wind_direction_deg": 210,
+        "weather_ids": [801],
+        "cloud_cover_percent": 20,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1798232481,
         "wind_speed": 5,
         "wind_gusts": 7,
@@ -183,24 +192,6 @@
         "wind_direction_deg": 240,
         "weather_ids": [802],
         "cloud_cover_percent": 40,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798225340,
-        "wind_speed": 3,
-        "wind_gusts": 11,
-        "wind_direction_deg": 223,
-        "weather_ids": [803],
-        "cloud_cover_percent": 66,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798223660,
-        "wind_speed": 3,
-        "wind_gusts": 13,
-        "wind_direction_deg": 229,
-        "weather_ids": [803],
-        "cloud_cover_percent": 66,
         "is_precipitating": false
       }
     ]

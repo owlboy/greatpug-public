@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-26T06:05:15Z",
-    "fetched_at_unix": 1798265115,
+    "fetched_at_utc": "2026-12-26T06:47:15Z",
+    "fetched_at_unix": 1798267635,
     "units": "imperial",
     "temperature": 33,
-    "relative_humidity_percent": 74,
-    "pressure_hpa": 1012,
+    "relative_humidity_percent": 75,
+    "pressure_hpa": 1013,
     "wind_speed": 8,
     "wind_gusts": null,
     "wind_direction_deg": 220,
     "winds_aloft": [
-      [850, 1426, 272, 16.2],
-      [700, 2967, 259, 21],
-      [500, 5512, 262, 25.6],
-      [300, 9063, 265, 33.5]
+      [850, 1418, 282, 16.2],
+      [700, 2960, 258, 21.2],
+      [500, 5504, 263, 26],
+      [300, 9050, 260, 32.8]
     ],
-    "winds_aloft_valid_unix": 1798264800,
+    "winds_aloft_valid_unix": 1798268400,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 0,
     "rain_last_hour_mm": null,
@@ -114,12 +114,12 @@
       },
       "hours": {
         "start_unix": 1798178400,
-        "temp_c": [-8.3, -8.9, -8.3, -8.9, -9.4, -10, -11.1, -11.1, -9.4, -7.8, -5.6, -3.3, -1.7, 0, 0.6, 0, -0.6, -0.6, 0, 0.6, 0.6, 1.1, 1.1, 1],
+        "temp_c": [-8.3, -8.9, -8.3, -8.9, -9.4, -10, -11.1, -11.1, -9.4, -7.8, -5.6, -3.3, -1.7, 0, 0.6, 0, -0.6, -0.6, 0, 0.6, 0.6, 1.1, 1.1, 1.7],
         "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
         "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
         "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0.04, 0.48, 0.98, 1.34, 1.48, 1.47, 1.23, 0.82, 0.28, 0, 0, 0, 0, 0, 0, 0, 0],
-        "wind_ms": [3.6, 3.1, 3.6, 5.1, 4.1, 4.6, 3.1, 4.1, 3.6, 3.6, 5.1, 3.6, 3.6, 3.1, 3.1, 5.1, 5.7, 6.2, 6.7, 4.1, 4.1, 3.1, 3.1, 5.9],
-        "wind_deg": [260, 260, 280, 290, 270, 280, 290, 280, 280, 280, 270, 270, 240, 237, 210, 190, 200, 200, 200, 210, 210, 220, 230, 231]
+        "wind_ms": [3.6, 3.1, 3.6, 5.1, 4.1, 4.6, 3.1, 4.1, 3.6, 3.6, 5.1, 3.6, 3.6, 3.1, 3.1, 5.1, 5.7, 6.2, 6.7, 4.1, 4.1, 3.1, 3.1, 3.6],
+        "wind_deg": [260, 260, 280, 290, 270, 280, 290, 280, 280, 280, 270, 270, 240, 237, 210, 190, 200, 200, 200, 210, 210, 220, 230, 220]
       },
       "sources": [
         "acis:MSN",
@@ -128,6 +128,15 @@
       ]
     },
     "history": [
+      {
+        "fetched_at_unix": 1798265115,
+        "wind_speed": 8,
+        "wind_gusts": null,
+        "wind_direction_deg": 220,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1798264695,
         "wind_speed": 7,
@@ -160,15 +169,6 @@
         "wind_speed": 7,
         "wind_gusts": 18,
         "wind_direction_deg": 220,
-        "weather_ids": [803],
-        "cloud_cover_percent": 75,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798256000,
-        "wind_speed": 9,
-        "wind_gusts": 21,
-        "wind_direction_deg": 210,
         "weather_ids": [803],
         "cloud_cover_percent": 75,
         "is_precipitating": false

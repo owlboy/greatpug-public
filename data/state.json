@@ -367,23 +367,5 @@
       [29975736, 0, 4, 16],
       [29975742, 1, 2, 1]
     ]
-  },
-  "airspace": {
-    "v": 1,
-    "source": "FAA NAS Status",
-    "attribution": "Airport status: FAA",
-    "generated_utc": "2026-12-28T19:14:41Z",
-    "msn": null,
-    "holds": [
-      {
-        "ap": "EWR",
-        "affects": "departures",
-        "reason": "weather",
-        "start_epoch_min": 29974736,
-        "start_source": "faa",
-        "end_epoch_min": 29974815
-      }
-    ],
-    "msn_next": null
   }
 }

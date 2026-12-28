@@ -3,22 +3,22 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-28T15:07:41Z",
-    "fetched_at_unix": 1798470461,
+    "fetched_at_utc": "2026-12-28T15:35:41Z",
+    "fetched_at_unix": 1798472141,
     "units": "imperial",
-    "temperature": 28,
-    "relative_humidity_percent": 90,
-    "pressure_hpa": 1025,
+    "temperature": 29,
+    "relative_humidity_percent": 92,
+    "pressure_hpa": 1026,
     "wind_speed": 0,
     "wind_gusts": null,
     "wind_direction_deg": 0,
     "winds_aloft": [
-      [850, 1515, 168, 2.5],
-      [700, 3039, 133, 3.7],
-      [500, 5566, 242, 9.9],
-      [300, 9063, 236, 19.7]
+      [850, 1514, 210, 2.4],
+      [700, 3037, 135, 5.1],
+      [500, 5563, 234, 10.2],
+      [300, 9061, 227, 17.5]
     ],
-    "winds_aloft_valid_unix": 1798470000,
+    "winds_aloft_valid_unix": 1798473600,
     "winds_aloft_source": "open-meteo",
     "cloud_cover_percent": 100,
     "rain_last_hour_mm": null,
@@ -26,12 +26,13 @@
     "is_precipitating": false,
     "weather_ids": [804],
     "cloud_layers": [
+      [1, 183, 0],
       [4, 4267, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1798469580,
-    "visibility_m": 11265,
-    "metar_wx": "",
+    "cloud_layers_observed_unix": 1798471920,
+    "visibility_m": 9656,
+    "metar_wx": "BR",
     "forecast": [
       {
         "date": "2026-12-28",
@@ -116,12 +117,12 @@
       },
       "hours": {
         "start_unix": 1798437600,
-        "temp_c": [-5.6, -7.2, -6.7, -7.2, -7.8, -6.7, -5.6, -4.4, -3.3],
+        "temp_c": [-5.6, -7.2, -6.7, -7.2, -7.8, -6.7, -5.6, -4.4, -2.2],
         "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0],
         "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0],
         "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0.01, 0.25],
-        "wind_ms": [0, 0, 0, 0, 0, 0, 0, 0, 0.9],
-        "wind_deg": [0, 0, 0, 0, 0, 0, 0, 0, 108]
+        "wind_ms": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "wind_deg": [0, 0, 0, 0, 0, 0, 0, 0, 0]
       },
       "sources": [
         "acis:MSN",
@@ -130,6 +131,15 @@
       ]
     },
     "history": [
+      {
+        "fetched_at_unix": 1798470461,
+        "wind_speed": 0,
+        "wind_gusts": null,
+        "wind_direction_deg": 0,
+        "weather_ids": [804],
+        "cloud_cover_percent": 100,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1798469201,
         "wind_speed": 5,

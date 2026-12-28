@@ -3,31 +3,31 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-28T02:53:37Z",
-    "fetched_at_unix": 1798426417,
+    "fetched_at_utc": "2026-12-28T03:00:38Z",
+    "fetched_at_unix": 1798426838,
     "units": "imperial",
     "temperature": 29,
-    "relative_humidity_percent": 78,
+    "relative_humidity_percent": 79,
     "pressure_hpa": 1026,
-    "wind_speed": 0,
-    "wind_gusts": null,
-    "wind_direction_deg": 0,
+    "wind_speed": 4,
+    "wind_gusts": 6,
+    "wind_direction_deg": 49,
     "winds_aloft": [
-      [850, 1525, 11, 3.7],
-      [700, 3041, 347, 10],
-      [500, 5574, 329, 18.9],
-      [300, 9095, 302, 27.3]
+      [850, 1521, 5, 3.9],
+      [700, 3037, 353, 8.1],
+      [500, 5569, 332, 18.8],
+      [300, 9087, 302, 29.5]
     ],
     "winds_aloft_valid_unix": 1798426800,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 0,
+    "cloud_cover_percent": 53,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
-    "weather_ids": [800],
+    "weather_ids": [803],
     "cloud_layers": [],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1798422780,
+    "cloud_layers_observed_unix": 1798426380,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -114,12 +114,12 @@
       },
       "hours": {
         "start_unix": 1798351200,
-        "temp_c": [-5, -5.6, -5.6, -6.1, -5, -4.4, -5, -5, -2.8, 2.2, 3.9, 6.1, 7.2, 7.2, 7.2, 6.1, 1.1, -1.7, -1.7, -3.3],
-        "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0.03, 0.35, 0.85, 1.31, 1.49, 1.48, 1.26, 0.86, 0.31, 0, 0, 0, 0],
-        "wind_ms": [0, 0, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 1.5, 0, 3.6, 3.1, 0, 0, 0, 0, 0],
-        "wind_deg": [0, 0, 350, 0, 0, 0, 0, 0, 0, 0, 0, 255, 0, 280, 310, 0, 0, 0, 0, 0]
+        "temp_c": [-5, -5.6, -5.6, -6.1, -5, -4.4, -5, -5, -2.8, 2.2, 3.9, 6.1, 7.2, 7.2, 7.2, 6.1, 1.1, -1.7, -1.7, -3.3, -3.9],
+        "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0.03, 0.35, 0.85, 1.31, 1.49, 1.48, 1.26, 0.86, 0.31, 0, 0, 0, 0, 0],
+        "wind_ms": [0, 0, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 1.5, 0, 3.6, 3.1, 0, 0, 0, 0, 0, 0],
+        "wind_deg": [0, 0, 350, 0, 0, 0, 0, 0, 0, 0, 0, 255, 0, 280, 310, 0, 0, 0, 0, 0, 0]
       },
       "sources": [
         "acis:MSN",
@@ -128,6 +128,15 @@
       ]
     },
     "history": [
+      {
+        "fetched_at_unix": 1798426417,
+        "wind_speed": 0,
+        "wind_gusts": null,
+        "wind_direction_deg": 0,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1798423897,
         "wind_speed": 0,

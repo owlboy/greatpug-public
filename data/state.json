@@ -3,20 +3,20 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-28T00:33:37Z",
-    "fetched_at_unix": 1798418017,
+    "fetched_at_utc": "2026-12-28T01:15:37Z",
+    "fetched_at_unix": 1798420537,
     "units": "imperial",
-    "temperature": 32,
-    "relative_humidity_percent": 72,
-    "pressure_hpa": 1026,
-    "wind_speed": 3,
-    "wind_gusts": 5,
-    "wind_direction_deg": 346,
+    "temperature": 31,
+    "relative_humidity_percent": 74,
+    "pressure_hpa": 1025,
+    "wind_speed": 0,
+    "wind_gusts": null,
+    "wind_direction_deg": 0,
     "winds_aloft": [
-      [850, 1520, 339, 4.6],
-      [700, 3031, 336, 8.3],
-      [500, 5560, 337, 25.1],
-      [300, 9076, 315, 29.6]
+      [850, 1524, 326, 5.6],
+      [700, 3035, 340, 8.2],
+      [500, 5565, 337, 25.1],
+      [300, 9079, 314, 30.4]
     ],
     "winds_aloft_valid_unix": 1798419600,
     "winds_aloft_source": "open-meteo",
@@ -27,7 +27,7 @@
     "weather_ids": [800],
     "cloud_layers": [],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1798415580,
+    "cloud_layers_observed_unix": 1798419180,
     "visibility_m": 16093,
     "metar_wx": "",
     "forecast": [
@@ -114,12 +114,12 @@
       },
       "hours": {
         "start_unix": 1798351200,
-        "temp_c": [-5, -5.6, -5.6, -6.1, -5, -4.4, -5, -5, -2.8, 2.2, 3.9, 6.1, 7.2, 7.2, 7.2, 6.1, 1.1, -1.7],
-        "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0.03, 0.35, 0.85, 1.31, 1.49, 1.48, 1.26, 0.86, 0.31, 0, 0],
-        "wind_ms": [0, 0, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 1.5, 0, 3.6, 3.1, 0, 0, 0],
-        "wind_deg": [0, 0, 350, 0, 0, 0, 0, 0, 0, 0, 0, 255, 0, 280, 310, 0, 0, 0]
+        "temp_c": [-5, -5.6, -5.6, -6.1, -5, -4.4, -5, -5, -2.8, 2.2, 3.9, 6.1, 7.2, 7.2, 7.2, 6.1, 1.1, -1.7, -1.7],
+        "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0.03, 0.35, 0.85, 1.31, 1.49, 1.48, 1.26, 0.86, 0.31, 0, 0, 0],
+        "wind_ms": [0, 0, 1.5, 0, 0, 0, 0, 0, 0, 0, 0, 1.5, 0, 3.6, 3.1, 0, 0, 0, 0],
+        "wind_deg": [0, 0, 350, 0, 0, 0, 0, 0, 0, 0, 0, 255, 0, 280, 310, 0, 0, 0, 0]
       },
       "sources": [
         "acis:MSN",
@@ -128,6 +128,15 @@
       ]
     },
     "history": [
+      {
+        "fetched_at_unix": 1798418017,
+        "wind_speed": 3,
+        "wind_gusts": 5,
+        "wind_direction_deg": 346,
+        "weather_ids": [800],
+        "cloud_cover_percent": 0,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1798415917,
         "wind_speed": 0,
@@ -153,33 +162,6 @@
         "wind_direction_deg": 310,
         "weather_ids": [800],
         "cloud_cover_percent": 1,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798410457,
-        "wind_speed": 2,
-        "wind_gusts": 3,
-        "wind_direction_deg": 320,
-        "weather_ids": [800],
-        "cloud_cover_percent": 1,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798409197,
-        "wind_speed": 0,
-        "wind_gusts": null,
-        "wind_direction_deg": 0,
-        "weather_ids": [800],
-        "cloud_cover_percent": 0,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798408777,
-        "wind_speed": 7,
-        "wind_gusts": null,
-        "wind_direction_deg": 310,
-        "weather_ids": [801],
-        "cloud_cover_percent": 20,
         "is_precipitating": false
       }
     ]

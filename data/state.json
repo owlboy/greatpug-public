@@ -3,20 +3,20 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-29T11:01:58Z",
-    "fetched_at_unix": 1798542118,
+    "fetched_at_utc": "2026-12-29T11:22:58Z",
+    "fetched_at_unix": 1798543378,
     "units": "imperial",
-    "temperature": 27,
+    "temperature": 26,
     "relative_humidity_percent": 92,
-    "pressure_hpa": 1021,
+    "pressure_hpa": 1020,
     "wind_speed": 1,
     "wind_gusts": 2,
     "wind_direction_deg": 77,
     "winds_aloft": [
-      [850, 1470, 294, 1.2],
-      [700, 2974, 185, 4],
-      [500, 5472, 154, 12.4],
-      [300, 8916, 159, 17.9]
+      [850, 1472, 287, 1.8],
+      [700, 2975, 181, 4.7],
+      [500, 5471, 153, 12.6],
+      [300, 8916, 152, 17.1]
     ],
     "winds_aloft_valid_unix": 1798542000,
     "winds_aloft_source": "open-meteo",
@@ -25,10 +25,12 @@
     "snow_last_hour_mm": null,
     "is_precipitating": false,
     "weather_ids": [804],
-    "cloud_layers": [],
+    "cloud_layers": [
+      [1, 122, 0]
+    ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1798541580,
-    "visibility_m": 6437,
+    "cloud_layers_observed_unix": 1798543080,
+    "visibility_m": 4023,
     "metar_wx": "BR",
     "forecast": [
       {
@@ -135,6 +137,15 @@
     },
     "history": [
       {
+        "fetched_at_unix": 1798542118,
+        "wind_speed": 1,
+        "wind_gusts": 2,
+        "wind_direction_deg": 77,
+        "weather_ids": [804],
+        "cloud_cover_percent": 99,
+        "is_precipitating": false
+      },
+      {
         "fetched_at_unix": 1798541698,
         "wind_speed": 1,
         "wind_gusts": 2,
@@ -203,15 +214,6 @@
         "wind_gusts": null,
         "wind_direction_deg": 0,
         "weather_ids": [741],
-        "cloud_cover_percent": 100,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798532736,
-        "wind_speed": 0,
-        "wind_gusts": null,
-        "wind_direction_deg": 0,
-        "weather_ids": [701],
         "cloud_cover_percent": 100,
         "is_precipitating": false
       }

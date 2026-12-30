@@ -3,12 +3,12 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-30T17:55:30Z",
-    "fetched_at_unix": 1798653330,
+    "fetched_at_utc": "2026-12-30T18:02:30Z",
+    "fetched_at_unix": 1798653750,
     "units": "imperial",
     "temperature": 28,
     "relative_humidity_percent": 86,
-    "pressure_hpa": 1026,
+    "pressure_hpa": 1025,
     "wind_speed": 5,
     "wind_gusts": null,
     "wind_direction_deg": 190,
@@ -26,11 +26,11 @@
     "is_precipitating": false,
     "weather_ids": [701],
     "cloud_layers": [
-      [3, 152, 0]
+      [3, 183, 0]
     ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1798652820,
-    "visibility_m": 4828,
+    "cloud_layers_observed_unix": 1798653180,
+    "visibility_m": 9656,
     "metar_wx": "BR",
     "forecast": [
       {
@@ -99,13 +99,7 @@
         "sunset_unix": 1799015637
       }
     ],
-    "alerts": [
-      {
-        "event": "Dense Fog Advisory",
-        "start_unix": 1798628460,
-        "end_unix": 1798653600
-      }
-    ],
+    "alerts": [],
     "override": null,
     "snow": {
       "days": {
@@ -122,12 +116,12 @@
       },
       "hours": {
         "start_unix": 1798610400,
-        "temp_c": [-2.8, -2.8, -2.8, -3.3, -3.3, -3.9, -3.9, -3.3, -3.3, -2.8, -2.8],
-        "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0.01, 0.17, 0.46, 0.54],
-        "wind_ms": [0, 0, 0, 0, 0, 0, 0, 0, 2.1, 0, 2.6],
-        "wind_deg": [0, 0, 0, 0, 0, 0, 0, 0, 150, 0, 170]
+        "temp_c": [-2.8, -2.8, -2.8, -3.3, -3.3, -3.9, -3.9, -3.3, -3.3, -2.8, -2.8, -2.2],
+        "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0.01, 0.17, 0.46, 0.41, 0.53],
+        "wind_ms": [0, 0, 0, 0, 0, 0, 0, 0, 2.1, 0, 2.6, 0],
+        "wind_deg": [0, 0, 0, 0, 0, 0, 0, 0, 150, 0, 170, 0]
       },
       "sources": [
         "acis:MSN",
@@ -136,6 +130,15 @@
       ]
     },
     "history": [
+      {
+        "fetched_at_unix": 1798653330,
+        "wind_speed": 5,
+        "wind_gusts": null,
+        "wind_direction_deg": 190,
+        "weather_ids": [701],
+        "cloud_cover_percent": 75,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1798652910,
         "wind_speed": 6,

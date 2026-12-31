@@ -3,20 +3,20 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-31T14:34:30Z",
-    "fetched_at_unix": 1798727670,
+    "fetched_at_utc": "2026-12-31T14:48:30Z",
+    "fetched_at_unix": 1798728510,
     "units": "imperial",
     "temperature": 30,
-    "relative_humidity_percent": 91,
+    "relative_humidity_percent": 90,
     "pressure_hpa": 1020,
     "wind_speed": 6,
     "wind_gusts": null,
     "wind_direction_deg": 180,
     "winds_aloft": [
-      [850, 1479, 230, 7.7],
-      [700, 3003, 266, 14.9],
-      [500, 5547, 315, 20.1],
-      [300, 9074, 309, 29.8]
+      [850, 1474, 231, 7.8],
+      [700, 2997, 264, 15.8],
+      [500, 5540, 315, 21.3],
+      [300, 9069, 315, 32.2]
     ],
     "winds_aloft_valid_unix": 1798729200,
     "winds_aloft_source": "open-meteo",
@@ -99,13 +99,7 @@
         "sunset_unix": 1799102092
       }
     ],
-    "alerts": [
-      {
-        "event": "Dense Fog Advisory",
-        "start_unix": 1798694940,
-        "end_unix": 1798729200
-      }
-    ],
+    "alerts": [],
     "override": null,
     "snow": {
       "days": {
@@ -136,6 +130,15 @@
       ]
     },
     "history": [
+      {
+        "fetched_at_unix": 1798727670,
+        "wind_speed": 6,
+        "wind_gusts": null,
+        "wind_direction_deg": 180,
+        "weather_ids": [701],
+        "cloud_cover_percent": 75,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1798725150,
         "wind_speed": 6,

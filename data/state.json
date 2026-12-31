@@ -3,8 +3,8 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-31T05:35:30Z",
-    "fetched_at_unix": 1798695330,
+    "fetched_at_utc": "2026-12-31T05:42:30Z",
+    "fetched_at_unix": 1798695750,
     "units": "imperial",
     "temperature": 25,
     "relative_humidity_percent": 93,
@@ -104,6 +104,11 @@
         "event": "Special Weather Statement",
         "start_unix": 1798688040,
         "end_unix": 1798696800
+      },
+      {
+        "event": "Dense Fog Advisory",
+        "start_unix": 1798694940,
+        "end_unix": 1798729200
       }
     ],
     "override": null,
@@ -136,6 +141,15 @@
       ]
     },
     "history": [
+      {
+        "fetched_at_unix": 1798695330,
+        "wind_speed": 7,
+        "wind_gusts": null,
+        "wind_direction_deg": 180,
+        "weather_ids": [701],
+        "cloud_cover_percent": 100,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1798694070,
         "wind_speed": 8,
@@ -197,15 +211,6 @@
         "wind_direction_deg": 160,
         "weather_ids": [701],
         "cloud_cover_percent": 100,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798686090,
-        "wind_speed": 4,
-        "wind_gusts": 7,
-        "wind_direction_deg": 197,
-        "weather_ids": [803],
-        "cloud_cover_percent": 83,
         "is_precipitating": false
       }
     ]

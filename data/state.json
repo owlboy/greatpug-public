@@ -3,28 +3,28 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2026-12-31T18:04:30Z",
-    "fetched_at_unix": 1798740270,
+    "fetched_at_utc": "2026-12-31T18:25:30Z",
+    "fetched_at_unix": 1798741530,
     "units": "imperial",
-    "temperature": 40,
-    "relative_humidity_percent": 78,
+    "temperature": 41,
+    "relative_humidity_percent": 77,
     "pressure_hpa": 1018,
-    "wind_speed": 12,
-    "wind_gusts": null,
-    "wind_direction_deg": 200,
+    "wind_speed": 5,
+    "wind_gusts": 11,
+    "wind_direction_deg": 167,
     "winds_aloft": [
-      [850, 1468, 228, 10.4],
-      [700, 2994, 276, 13.8],
-      [500, 5549, 309, 19.2],
-      [300, 9082, 306, 29.2]
+      [850, 1466, 220, 10.7],
+      [700, 2992, 274, 14],
+      [500, 5548, 308, 18.3],
+      [300, 9084, 306, 28.9]
     ],
     "winds_aloft_valid_unix": 1798740000,
     "winds_aloft_source": "open-meteo",
-    "cloud_cover_percent": 75,
+    "cloud_cover_percent": 3,
     "rain_last_hour_mm": null,
     "snow_last_hour_mm": null,
     "is_precipitating": false,
-    "weather_ids": [803],
+    "weather_ids": [800],
     "cloud_layers": [
       [3, 2134, 0]
     ],
@@ -36,13 +36,13 @@
       {
         "date": "2026-12-31",
         "temp_min": 26,
-        "temp_max": 40,
-        "weather_ids": [803],
+        "temp_max": 41,
+        "weather_ids": [800],
         "precip_chance_percent": 0,
         "rain_mm": null,
         "snow_mm": null,
         "wind_speed": 10,
-        "cloud_cover_percent": 64,
+        "cloud_cover_percent": 6,
         "sunrise_unix": 1798723716,
         "sunset_unix": 1798756281
       },
@@ -130,6 +130,15 @@
       ]
     },
     "history": [
+      {
+        "fetched_at_unix": 1798740270,
+        "wind_speed": 12,
+        "wind_gusts": null,
+        "wind_direction_deg": 200,
+        "weather_ids": [803],
+        "cloud_cover_percent": 75,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1798739850,
         "wind_speed": 10,

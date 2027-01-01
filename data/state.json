@@ -3,20 +3,20 @@
     "version": "https://github.com/owlboy/greatpug-public/releases/tag/2026.12.24"
   },
   "weather": {
-    "fetched_at_utc": "2027-01-01T10:33:39Z",
-    "fetched_at_unix": 1798799619,
+    "fetched_at_utc": "2027-01-01T11:15:39Z",
+    "fetched_at_unix": 1798802139,
     "units": "imperial",
     "temperature": 28,
-    "relative_humidity_percent": 90,
-    "pressure_hpa": 1018,
+    "relative_humidity_percent": 89,
+    "pressure_hpa": 1017,
     "wind_speed": 3,
     "wind_gusts": 5,
     "wind_direction_deg": 41,
     "winds_aloft": [
-      [850, 1456, 275, 5.1],
-      [700, 3013, 304, 11.7],
-      [500, 5580, 317, 17.5],
-      [300, 9110, 306, 26.5]
+      [850, 1458, 280, 4.8],
+      [700, 3016, 305, 11.9],
+      [500, 5582, 318, 17.2],
+      [300, 9110, 307, 27.1]
     ],
     "winds_aloft_valid_unix": 1798801200,
     "winds_aloft_source": "open-meteo",
@@ -25,9 +25,11 @@
     "snow_last_hour_mm": null,
     "is_precipitating": false,
     "weather_ids": [800],
-    "cloud_layers": [],
+    "cloud_layers": [
+      [3, 792, 0]
+    ],
     "cloud_layers_station": "KMSN",
-    "cloud_layers_observed_unix": 1798799400,
+    "cloud_layers_observed_unix": 1798801920,
     "visibility_m": 4828,
     "metar_wx": "BR",
     "forecast": [
@@ -114,12 +116,12 @@
       },
       "hours": {
         "start_unix": 1798696800,
-        "temp_c": [-3.3, -2.2, -1.7, -2.2, -2.8, -2.2, -1.7, -1.1, -0.6, 1.7, 3.9, 4.4, 5.6, 6.7, 6.1, 5, 3.9, 2.8, 1.1, 0.6, 0, 0, -1.1, -2.2, -3.3, -3.9, -4.4, -5],
-        "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0, 0.22, 0.84, 1.22, 1.38, 1.45, 1.23, 0.9, 0.49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-        "wind_ms": [3.6, 2.6, 3.6, 2.6, 3.1, 3.1, 2.6, 2.6, 2.6, 2.6, 4.6, 5.1, 3.1, 4.6, 4.1, 3.6, 3.1, 1.5, 0, 1.5, 0, 0, 1.5, 0, 0, 0, 0, 2.1],
-        "wind_deg": [190, 190, 170, 160, 160, 190, 190, 180, 170, 200, 210, 200, 200, 170, 180, 180, 180, 190, 0, 180, 0, 0, 200, 0, 0, 0, 0, 340]
+        "temp_c": [-3.3, -2.2, -1.7, -2.2, -2.8, -2.2, -1.7, -1.1, -0.6, 1.7, 3.9, 4.4, 5.6, 6.7, 6.1, 5, 3.9, 2.8, 1.1, 0.6, 0, 0, -1.1, -2.2, -3.3, -3.9, -4.4, -5, -5],
+        "snow_cm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "rain_mm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "sun_mj": [0, 0, 0, 0, 0, 0, 0, 0, 0.22, 0.84, 1.22, 1.38, 1.45, 1.23, 0.9, 0.49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        "wind_ms": [3.6, 2.6, 3.6, 2.6, 3.1, 3.1, 2.6, 2.6, 2.6, 2.6, 4.6, 5.1, 3.1, 4.6, 4.1, 3.6, 3.1, 1.5, 0, 1.5, 0, 0, 1.5, 0, 0, 0, 0, 2.1, 0],
+        "wind_deg": [190, 190, 170, 160, 160, 190, 190, 180, 170, 200, 210, 200, 200, 170, 180, 180, 180, 190, 0, 180, 0, 0, 200, 0, 0, 0, 0, 340, 0]
       },
       "sources": [
         "acis:MSN",
@@ -128,6 +130,15 @@
       ]
     },
     "history": [
+      {
+        "fetched_at_unix": 1798799619,
+        "wind_speed": 3,
+        "wind_gusts": 5,
+        "wind_direction_deg": 41,
+        "weather_ids": [800],
+        "cloud_cover_percent": 2,
+        "is_precipitating": false
+      },
       {
         "fetched_at_unix": 1798798359,
         "wind_speed": 1,
@@ -189,24 +200,6 @@
         "wind_direction_deg": 214,
         "weather_ids": [801],
         "cloud_cover_percent": 12,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798791640,
-        "wind_speed": 1,
-        "wind_gusts": 2,
-        "wind_direction_deg": 248,
-        "weather_ids": [802],
-        "cloud_cover_percent": 39,
-        "is_precipitating": false
-      },
-      {
-        "fetched_at_unix": 1798789119,
-        "wind_speed": 1,
-        "wind_gusts": 2,
-        "wind_direction_deg": 248,
-        "weather_ids": [802],
-        "cloud_cover_percent": 39,
         "is_precipitating": false
       }
     ]
